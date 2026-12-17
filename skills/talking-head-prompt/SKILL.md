@@ -47,7 +47,7 @@ The owner controls camera angle and lens before any video renders. Never invent 
 
 Camera wording rules are unchanged: always static/locked-off, describe leans body-only, never "toward the lens".
 
-**Gaze rule (Son, Dec 17, 2026):** on any off-front angle (OTS, three-quarter, or anything not shot straight down the lens axis), he must NOT look at the camera. Replace "speaking directly to the viewer" with "speaking to someone sitting across the desk from him, off camera", and the face block's "level gaze straight into the lens" with "level gaze fixed straight ahead across the desk on the person he is talking to; he never turns his head toward the camera and never looks into the lens." Only the true front angle keeps direct-to-lens gaze.
+**Gaze rule (Son, Dec 17, 2026, refined same day):** on any off-front angle (OTS, three-quarter, or anything not shot straight down the lens axis), he must NOT look at the camera — and his head must not be turned in three-quarter view either. His head faces **straight ahead, square to the front axis of the desk**, exactly as it would face the camera in the front shot; only the camera itself sits off to the side, so his face reads as frontal-but-offset in frame and his eyes look straight ahead **past** the camera. Never "looking across the desk sideways", never into the lens. Prompt wording that works: "He faces straight ahead toward the front of the desk — his head square to the front, not turned toward or away from the camera. His eyes look straight ahead, past the camera." Replace "speaking directly to the viewer" with "speaking to someone sitting across the desk from him, off camera". Only the true front angle keeps direct-to-lens gaze.
 
 ## Workflow: reference request ID → new prompt
 
