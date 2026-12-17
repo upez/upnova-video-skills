@@ -24,9 +24,28 @@ what's installed.
 
 **Needs:** the fal MCP connector, signed in to the Upnova fal account (`upnova`), so the agent can read request history and render. `ffmpeg` for the after-render checks.
 
-**Default engine: fal × `fal-ai/wan-3-prime/reference-to-video` × 720p, 9:16.** Only leave this default when the brief names another engine.
+**Default engine: fal × `alibaba/happy-wan/prime/reference-to-video` × 720p, 9:16, `audio: true`.** Only leave this default when the brief names another engine. HappyWan Prime holds the camera locked and takes the same recipe as the old Wan default (prompt + reference images + voice-reference audio); it has NO `enable_prompt_expansion` or `seed` parameter, and no seed means takes of the same input can differ — re-render only when a take actually fails a check. `fal-ai/wan-3-prime/reference-to-video` stays as the fallback engine (Son approved its plate-faithful framing, but on short clips it push-ins despite locked wording — tested Dec 17, 2026).
 
-**Golden reference:** fal request `01a1c493-1269-7492-9026-db6a023a0fa7` (v5b with Plate A, approved by Son on Nov 10, 2026). The full prompt, split into fixed and script-bound blocks, is in [references/golden-v5b.md](references/golden-v5b.md). Use it when the user gives no other request ID.
+**Golden reference:** fal request `01a1c493-1269-7492-9026-db6a023a0fa7` (v5b with Plate A, approved by Son on Nov 10, 2026). The full prompt, split into fixed and script-bound blocks, is in [references/golden-v5b.md](references/golden-v5b.md). Use it when the user gives no other request ID. Its blocks were built for the old Wan engine — reuse the blocks, but render on the default engine above.
+
+## Camera & lens control (pre-flight)
+
+The owner controls camera angle and lens before any video renders. Never invent a camera setup: ask which preset (or custom values) they want.
+
+**Presets** (each is a ready-to-paste Camera block, name it or tweak its numbers):
+
+| Preset | Camera block text |
+|---|---|
+| `WIDE-STUDIO` | Eye-level wide shot from the front of the desk, centered on him, showing his full upper body, both hands, the whole table top and generous empty white studio around him. Shot on a 35mm lens at f/2.8. |
+| `MEDIUM-STANDARD` | Eye-level medium shot centered on him showing his full upper body, both hands, the table top and the room behind him. Shot on a 50mm lens at f/2.0. |
+| `MEDIUM-CINEMA` (current house look) | Eye-level medium shot centered on him showing his full upper body, both hands, the table top and the room behind him. RED camera, 55mm, f/1.4. |
+| `CLOSE-TALK` | Eye-level medium close-up from just above the laptop, framing him from the chest up with both hands still visible at the bottom edge of frame, shallow depth of field. Shot on an 85mm lens at f/1.8. |
+| `OTS-LEFT` / `OTS-RIGHT` | Eye-level over-the-shoulder shot from just off his left/right shoulder, the MacBook screen edge in the near foreground out of focus, his face sharp in the mid frame. Shot on a 65mm lens at f/2.0. |
+| `LOW-AUTHORITY` | Slightly below eye-level, camera tilted up a few degrees, centered on him showing his full upper body and both hands. Shot on a 40mm lens at f/2.8. |
+
+**Pre-flight, in order:** (1) Owner picks a preset or gives custom values (angle, height, distance, focal length, aperture, camera look). (2) Render a **still preview first** — `google/nano-banana-3/edit` with the locked room plate as input and the chosen camera block as the edit instruction, 9:16, ~$0.05–0.11 — so the exact framing and lens look are approved before any video spend. (3) On approval, render the video with the approved camera block swapped into the fixed Camera lines, and pass the approved still as the new room plate (Image 2) so the video inherits the exact framing.
+
+Camera wording rules are unchanged: always static/locked-off, describe leans body-only, never "toward the lens".
 
 ## Workflow: reference request ID → new prompt
 
