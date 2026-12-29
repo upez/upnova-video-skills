@@ -1,0 +1,56 @@
+{
+  "seconds": 21,
+  "shop": {"name": "your store"},
+  "banner": {"rows": ["YOUR BANNER", "GOES HERE"], "until": 2},
+  "captions": [[2, 2.9, "Introduce a"], [3, 4.4, "bundle builder|deal."], [4.5, 5.4, "Buy 2,"], [5.4, 6.4, "save 10%."], [6.5, 7.3, "Buy 3,"], [7.3, 8.4, "save 15%."], [8.5, 9.3, "A banner will"], [9.3, 11, "float away"], [11.1, 12.4, "inside the cart."], [12.5, 14.4, "1 item away"], [14.5, 17, "the discounted price"], [17.1, 19, "comment “upsell”,"], [19.1, 21, "Completely free."]],
+  "shots": [
+    { "from": 3, "to": 8.4, "widget": "bundle-builder",
+      "changes": [
+        {"at": 4.45, "set": {"items": 2}},
+        {"at": 6.45, "set": {"items": 3}}
+      ],
+      "views": [
+        {"top": 0},
+        {"at": 4.0, "move": 0.45, "focus": "slot-2", "w": 222, "across": "slots"},
+        {"at": 5.2, "focus": "deal", "w": 222, "across": "slots"},
+        {"at": 6.2, "focus": "slot-3", "w": 222, "across": "slots"},
+        {"at": 7.1, "focus": "deal", "w": 222, "across": "slots"}
+      ],
+      "circles": [
+        {"part": "title", "from": 3.1, "to": 4},
+        {"part": "slot-2", "from": 4.6, "to": 5.2},
+        {"part": "deal", "from": 5.5, "to": 6.2},
+        {"part": "slot-3", "from": 6.55, "to": 7.1},
+        {"part": "deal", "from": 7.4, "to": 8.4}
+      ],
+      "hide": [
+        {"parts": ["products"], "from": 4.5}
+      ] },
+    { "from": 8.5, "to": 11, "widget": "shop-page",
+      "views": [
+        {"top": 0},
+        {"at": 9.3, "move": 1.6, "top": 330}
+      ],
+      "circles": [
+        {"part": "banner-text", "from": 8.6, "to": 11}
+      ] },
+    { "from": 11.1, "to": 17, "widget": "cart",
+      "views": [
+        {"focus": "deal", "w": 490},
+        {"at": 12.2, "move": 0.5, "focus": "next-tier", "w": 296, "across": "deal-title"},
+        {"at": 14.3, "move": 0.6, "focus": "offer-price-1", "w": 172}
+      ],
+      "circles": [
+        {"part": "deal", "from": 11.2, "to": 12.2},
+        {"part": "next-tier", "from": 12.7, "to": 14.3},
+        {"part": "offer-price-1", "from": 14.9, "to": 17}
+      ],
+      "hide": [
+        {"parts": ["offer-add-1", "offer-add-2"], "from": 14.3}
+      ] },
+    { "from": 17.1, "to": 19, "widget": "comment-box", "data": {"text": "upsell"},
+      "changes": [
+        {"at": 17.5, "take": 0.5, "set": {"typed": 1}}
+      ] }
+  ]
+}

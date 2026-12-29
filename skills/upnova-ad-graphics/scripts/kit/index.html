@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url(/font/Medium);font-weight:400 500}@font-face{font-family:Inter;src:url(/font/SemiBold);font-weight:600}@font-face{font-family:Inter;src:url(/font/Bold);font-weight:700}
+html,body{margin:0;background:#f1f2f3;overflow:hidden}#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,Arial,sans-serif;color:#0C110D}
+#stage>*{position:absolute}#grid,#figure,#ink{left:0;top:0;width:1080px;height:1920px}
+#grid{background-image:linear-gradient(90deg,rgba(12,17,13,.12) 2px,transparent 2px),linear-gradient(rgba(12,17,13,.12) 2px,transparent 2px);background-size:54px 54px;background-position:26px 26px}
+#panel{overflow:hidden;background:#fff;border-radius:30px}#shadow{border-radius:30px;box-shadow:0 12px 36px rgba(12,17,13,.16)}
+#widget,#world{position:absolute;left:0;top:0;transform-origin:0 0}#widget{width:430px}.widget{color:#1a1a1a;line-height:1.3}.widget *{box-sizing:border-box}
+#sheet{left:0;top:0;width:1080px;height:960px;overflow:hidden}#sheet>canvas{position:absolute;left:0;top:0}.sheet{position:absolute;background:#fff;border-radius:18px;overflow:hidden;will-change:transform;outline:1px solid rgba(12,17,13,.16);box-shadow:0 5px 18px rgba(12,17,13,.13)}
+#caption,#banner{white-space:nowrap;font-weight:700}#caption{letter-spacing:-.07em;line-height:1.43}#banner{letter-spacing:-.02em;line-height:1.12;text-align:center;background:#C5EEA8;border-radius:16px;padding:34px 40px}
+.pill{background:#C5EEA8;border-radius:28px;padding:0 30px;margin-right:22px;display:inline-block}
+</style><div id="stage"><div id="grid"></div><canvas id="figure" width="1080" height="1920"></canvas><div id="shadow"></div><div id="panel"><div id="widget" class="widget"></div></div><div id="sheet"><canvas id="paper"></canvas><div id="world"></div><canvas id="pen"></canvas></div><canvas id="ink" width="1080" height="1920"></canvas><div id="banner"></div><div id="caption"></div></div>
+<script type="module" src="/kit/kit.js"></script>
