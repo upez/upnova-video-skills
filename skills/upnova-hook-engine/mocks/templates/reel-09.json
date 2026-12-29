@@ -1,14 +1,11 @@
 {
-  "template": true,
   "reel": 9,
   "label": "9. Night walk selfie",
   "mechanism": "Baseline: face + caption",
   "avatar": true,
   "scene": {
-    "room": "street",
-    "mood": "night",
     "camera": {"head": {"x": 500, "y": 700, "h": 820}, "fov": 58, "height": -0.06, "angle": 0.05},
-    "presenter": {"standing": true, "top": "#c9ad84", "hair": "#b98f5d", "longHair": true, "pose": "selfie-left", "tilt": -0.06}
+    "presenter": {"standing": true, "pose": "selfie-left", "tilt": -0.06}
   },
   "overlay": [
     {"type": "caption", "x": 540, "y": 1420, "text": "[first words, no graphics]", "at": 0.5}

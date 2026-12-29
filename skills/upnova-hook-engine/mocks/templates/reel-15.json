@@ -1,15 +1,12 @@
 {
-  "template": true,
   "reel": 15,
   "label": "15. Famous name claim",
   "mechanism": "Question card + Receipt overlay",
   "avatar": true,
   "scene": {
-    "room": "dining",
-    "mood": "day",
     "camera": {"head": {"x": 519, "y": 555, "h": 650}, "fov": 36},
-    "presenter": {"top": "#8a7f78", "hair": "#6b4a35", "longHair": true, "glasses": true, "bareArms": true, "pose": "mic-left", "hold": ["mic", null]},
-    "props": [{"type": "desk", "color": "#a9804f"}]
+    "presenter": {"pose": "chin-left"},
+    "props": [{"type": "desk"}]
   },
   "overlay": [
     {"type": "caption", "x": 540, "y": 1017, "text": "[first words]"},

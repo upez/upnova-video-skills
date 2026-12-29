@@ -73,8 +73,4 @@ try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDel
 if (error) { console.error("FAILED: " + error); process.exit(1); }
 
 console.log(`${specs.length} mocks, ${saved.length} pictures in ${path.resolve(out)}`);
-for (const s of specs) {
-  const left = JSON.stringify((s.overlay || []).map((b) => [b.text].flat().filter(Boolean).join(" "))).match(/\[(?!PROOF NEEDED)[^\]"]+\]/g);
-  if (left && !s.template) console.warn(`${s.id}: placeholder text still in place: ${left.join(", ")}`);
-}
 process.exit(0);

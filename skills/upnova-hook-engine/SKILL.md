@@ -1,6 +1,6 @@
 ---
 name: upnova-hook-engine
-description: "Generate VISUAL hooks for an Upnova video brief: 3 frame-1 visual hook options, each written as a frame-1 layout spec with the mechanism name, why it fits, the source reel from the Visual Hook Library, the assets needed, the on-screen edit path for the first 3 seconds, and a mock picture of each option (a 3D block scene with flat 2D blocks on top, plus a version without the 2D blocks for avatar video generation). Use when the editor has a video brief and needs visual hooks, asks for a 'visual hook pack', 'hook engine', 'visual hooks for this brief', 'what should my first frame be', 'what do I put on screen at 0:00', 'how do I visualize this hook', or wants to learn to spot visual hook mechanisms (coach mode, quiz me, teach me visual hooks). This skill does NOT write, rewrite, or adjust copywriting hooks or spoken lines: the copy line comes into the brief and the skill designs what is on screen to make it land. Runs before the edit: the chosen visual hook then goes into upnova-reels-video to build the actual edit."
+description: "Generate VISUAL hooks for an Upnova video brief: 3 frame-1 visual hook options, each written as a frame-1 layout spec with the mechanism name, why it fits, the source reel from the Visual Hook Library, the assets needed, the on-screen edit path for the first 3 seconds, and a mock picture of each option (a generic faceless 3D block figure with flat 2D blocks on top, plus a version without the 2D blocks for avatar video generation). Use when the editor has a video brief and needs visual hooks, asks for a 'visual hook pack', 'hook engine', 'visual hooks for this brief', 'what should my first frame be', 'what do I put on screen at 0:00', 'how do I visualize this hook', or wants to learn to spot visual hook mechanisms (coach mode, quiz me, teach me visual hooks). This skill does NOT write, rewrite, or adjust copywriting hooks or spoken lines: the copy line comes into the brief and the skill designs what is on screen to make it land. Runs before the edit: the chosen visual hook then goes into upnova-reels-video to build the actual edit."
 ---
 
 # Upnova Hook Engine
@@ -161,23 +161,28 @@ Never ask the editor to pick from text alone. Every option in the pack, all 3, c
 Read `references/mocks.md`, then for each option:
 
 1. Copy the matching reel's template from `mocks/templates/reel-NN.json` into the project, for
-   example `hook-packs/mocks/<slug>/v1.json`, and delete its `"template": true` line.
-2. Change the scene and the 2D blocks to match the option you wrote: same text, same object, same
-   place, same entry time. Replace every `[PLACEHOLDER]`. Proof he doesn't have yet stays
-   `[PROOF NEEDED: ...]`, never a made-up number.
+   example `hook-packs/mocks/<slug>/v1.json`.
+2. Change the pose, framing and 2D blocks to match the option you wrote: same object, same place, same
+   number of text rows, same entry time. The words themselves stay in the written option: the mock
+   draws every row of text as a plain bar.
 3. Render all three:
    `node <this skill's folder>/scripts/mock/render.mjs hook-packs/mocks/<slug> --out hook-packs/mocks/<slug>/out --sheet --cols 3`
-4. Look at every picture yourself. Fix text that covers the face, blocks that overlap by accident,
+4. Look at every picture yourself. Fix blocks that cover the head, blocks that overlap by accident,
    and anything that doesn't match the written option.
 5. Show the `with-2d-blocks` pictures in the reply (attach or send the files; a path alone is not
    showing them), then ask for the pick.
 
-**Mocks are built from blocks only.** Never use existing footage, a still, or a photo of a person as
-a mock, including the library's frame images. The room, props and presenter are 3D blocks; banners,
-cards, captions and screenshots are flat 2D blocks on a separate layer.
+**Keep mocks super generic.** Anything specific gets copied by video models.
+
+- Blocks only. Never use existing footage, a still, or a photo of a person, including the library's
+  frame images.
+- One plain grey figure: no face, hair, clothes, gender or other features.
+- No background or room. The setting is written in the option, not drawn.
+- 2D blocks show that there is text, a picture or a button there. They never show real words,
+  numbers or logos.
 
 **Avatar video generation: the 2D blocks must be removed.** Only ever give a video or image model the
-`avatar-clean` picture. If the 2D blocks go in, the model bakes fake text and cards into the footage
+`avatar-clean` picture. If the 2D blocks go in, the model bakes bars and cards into the footage
 and the real ones can't be edited. The banner, cards and captions are added afterwards, in the edit.
 
 ## Step 5: Check before sending

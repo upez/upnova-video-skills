@@ -7,7 +7,7 @@ const save = (name, blob) => fetch(`/save?name=${encodeURIComponent(name)}`, { m
 function withBlocks(spec, s) {
   const cv = new OffscreenCanvas(W, H), c = cv.getContext("2d"), blocks = spec.overlay || [], w = spec.window;
   if (w) {                                     // presenter in a window, 2D canvas around it
-    c.fillStyle = w.canvas || "#eef0ec"; c.fillRect(0, 0, W, H); drawOverlay(c, blocks, true);
+    c.fillStyle = "#f1f2f3"; c.fillRect(0, 0, W, H); drawOverlay(c, blocks, true);
     const put = (img) => c.drawImage(img, w.x - w.sx * w.scale, w.y - w.sy * w.scale, W * w.scale, H * w.scale);
     c.save(); c.beginPath(); c.roundRect(w.x, w.y, w.w, w.h, w.r || 0); c.clip(); put(s.full); c.restore();
     if (w.pop) { c.save(); c.beginPath(); c.rect(w.x, 0, w.w, w.y + 2); c.clip(); put(s.cutout); c.restore(); }

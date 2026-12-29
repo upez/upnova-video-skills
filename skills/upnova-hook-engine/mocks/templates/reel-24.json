@@ -1,15 +1,11 @@
 {
-  "template": true,
   "reel": 24,
   "label": "24. Identity callout",
   "mechanism": "Question card",
   "avatar": true,
   "scene": {
-    "room": "brick",
-    "mood": "day",
     "camera": {"head": {"x": 605, "y": 960, "h": 320}},
-    "presenter": {"top": "#2b97ad", "hair": "#26211f", "longHair": true, "pose": [[-0.13, 0.93, 0.3], [0.04, 0.78, 0.3]], "hold": ["pencil", null], "pants": "#c9ced3"},
-    "props": [{"type": "stool"}]
+    "presenter": {"pose": [[-0.13, 0.93, 0.3], [0.04, 0.78, 0.3]]}
   },
   "overlay": [
     {"type": "card", "x": 540, "y": 512, "w": 640, "text": ["[HOW THE", "VIEWER FEELS?]"], "size": 82},

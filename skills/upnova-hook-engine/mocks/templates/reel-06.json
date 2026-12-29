@@ -1,5 +1,4 @@
 {
-  "template": true,
   "reel": 6,
   "label": "6. Headline over the tool",
   "mechanism": "Promise banner + Demo-first artifact",
@@ -7,16 +6,13 @@
   "window": {"x": 75, "y": 1340, "w": 930, "h": 580, "r": 60, "sx": 0, "sy": 762, "scale": 0.861, "pop": true},
   "source_note": "Laid out from the bank poster: the reel's video returns 404.",
   "scene": {
-    "room": "backdrop",
-    "mood": "day",
     "camera": {"head": {"x": 540, "y": 760, "h": 600}, "fov": 34},
-    "presenter": {"top": "#26282b", "hair": "#2e2622", "pose": [[-0.17, 1.03, 0.28], [0.17, 0.78, 0.34]]},
-    "props": [{"type": "desk-mic", "x": 0.05}]
+    "presenter": {"pose": [[-0.17, 1.03, 0.28], [0.17, 0.78, 0.34]]}
   },
   "overlay": [
-    {"type": "caption", "x": 540, "y": 255, "text": "[WHAT THE TOOL DOES WELL]", "size": 70, "ink": true, "behind": true},
+    {"type": "caption", "x": 540, "y": 255, "text": "[WHAT THE TOOL DOES WELL]", "size": 70, "behind": true},
     {"type": "banner", "x": 540, "y": 378, "w": 780, "text": "[THE KEY PHRASE]", "size": 76, "behind": true},
-    {"type": "browser", "x": 540, "y": 704, "w": 850, "h": 456, "tone": "dark", "text": "[the prompt you type]", "size": 40, "behind": true},
-    {"type": "caption", "x": 450, "y": 1006, "text": "[spoken word]", "ink": true, "size": 70, "behind": true}
+    {"type": "browser", "x": 540, "y": 704, "w": 850, "h": 456, "text": "[the prompt you type]", "size": 40, "behind": true},
+    {"type": "caption", "x": 450, "y": 1006, "text": "[spoken word]", "size": 70, "behind": true}
   ]
 }

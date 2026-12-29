@@ -1,19 +1,16 @@
 {
-  "template": true,
   "reel": 25,
   "label": "25. Three blurred thumbnails",
   "mechanism": "Demo-first artifact",
   "avatar": true,
   "scene": {
-    "room": "loungeDark",
-    "mood": "moody",
     "camera": {"head": {"x": 290, "y": 510, "h": 350}},
-    "presenter": {"standing": true, "top": "#2a2c30", "hair": "#3a2e28", "cap": "#a83237", "bareArms": true, "pose": "count", "fingers": 3, "hold": ["mic", null], "yaw": 0.12}
+    "presenter": {"standing": true, "pose": "hand-up", "yaw": 0.12}
   },
   "overlay": [
-    {"type": "shot", "x": 750, "y": 328, "w": 492, "h": 274, "number": 1, "blur": true, "r": 6},
-    {"type": "shot", "x": 620, "y": 700, "w": 232, "h": 424, "number": 2, "blur": true, "r": 6},
-    {"type": "shot", "x": 878, "y": 700, "w": 232, "h": 424, "number": 3, "blur": true, "r": 6},
+    {"type": "shot", "x": 750, "y": 328, "w": 492, "h": 274, "blur": true, "r": 6},
+    {"type": "shot", "x": 620, "y": 700, "w": 232, "h": 424, "blur": true, "r": 6},
+    {"type": "shot", "x": 878, "y": 700, "w": 232, "h": 424, "blur": true, "r": 6},
     {"type": "caption", "x": 540, "y": 1240, "text": "[3 TYPES OF X]", "size": 84}
   ]
 }

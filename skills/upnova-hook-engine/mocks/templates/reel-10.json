@@ -1,14 +1,11 @@
 {
-  "template": true,
   "reel": 10,
   "label": "10. Two results, one gap",
   "mechanism": "Receipt overlay",
   "avatar": true,
   "scene": {
-    "room": "cabin",
-    "mood": "day",
     "camera": {"head": {"x": 530, "y": 620, "h": 470}},
-    "presenter": {"top": "#a35f62", "hair": "#6b4a35", "longHair": true, "glasses": true, "bareArms": true, "pose": "mic-open", "hold": ["mic", null]}
+    "presenter": {"pose": "chin-open"}
   },
   "overlay": [
     {"type": "caption", "x": 540, "y": 962, "text": "[first words]"},

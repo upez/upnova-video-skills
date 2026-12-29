@@ -1,20 +1,17 @@
 {
-  "template": true,
   "reel": 17,
   "label": "17. A or B: two carts",
   "mechanism": "Comparison canvas",
   "avatar": false,
   "scene": {
-    "room": "canvas",
-    "mood": "studio",
     "camera": {"pos": [0, 1.25, 2.6], "look": [0, 1.25, 0], "fov": 30},
     "objects": [{"type": "phone", "at": [-0.18, 1.394, 0], "scale": 0.735}, {"type": "phone", "at": [0.18, 1.394, 0], "scale": 0.735}]
   },
   "overlay": [
-    {"type": "letter", "x": 292, "y": 262, "letter": "A", "text": "[OPTION A]", "tone": "green"},
-    {"type": "letter", "x": 788, "y": 262, "letter": "B", "text": "[OPTION B]"},
+    {"type": "letter", "x": 292, "y": 262, "text": "[OPTION A]"},
+    {"type": "letter", "x": 788, "y": 262, "text": "[OPTION B]"},
     {"type": "rows", "x": 292, "y": 760, "w": 310, "h": 780, "rows": ["title", "item", "text", "total"]},
     {"type": "rows", "x": 788, "y": 760, "w": 310, "h": 780, "rows": ["title", "bar", "item", "item", "total"]},
-    {"type": "caption", "x": 540, "y": 1470, "text": ["[YOUR A OR B QUESTION,", "WORD BY WORD]"], "ink": true, "size": 76}
+    {"type": "caption", "x": 540, "y": 1470, "text": ["[YOUR A OR B QUESTION,", "WORD BY WORD]"], "size": 76}
   ]
 }

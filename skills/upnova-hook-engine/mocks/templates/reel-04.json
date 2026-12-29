@@ -1,15 +1,11 @@
 {
-  "template": true,
   "reel": 4,
   "label": "4. Diagnosis to camera",
   "mechanism": "Baseline: face + caption",
   "avatar": true,
   "scene": {
-    "room": "concrete",
-    "mood": "moody",
     "camera": {"head": {"x": 624, "y": 825, "h": 620}, "fov": 36},
-    "presenter": {"top": "#3f4349", "hair": "#1f1d1d", "glasses": true, "pose": [[-0.17, 0.99, 0.3], [0.17, 0.78, 0.34]]},
-    "props": [{"type": "desk-mic", "x": 0.18}]
+    "presenter": {"pose": [[-0.17, 0.99, 0.3], [0.17, 0.78, 0.34]]}
   },
   "overlay": [
     {"type": "arrow", "x": 330, "y": 330, "w": 520, "text": "[WHO THIS IS FOR]", "at": 1, "to": [560, 520], "size": 44},
