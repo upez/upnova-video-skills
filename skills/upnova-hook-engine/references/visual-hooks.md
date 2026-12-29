@@ -2,6 +2,8 @@
 
 Pulled from the 25 reels in the Idea Bank (DocStash 4fr5lk). One frame per reel, the mechanism, why it works, the copy hook it pairs with, the edit path after 0:00, and an Upnova version. Live page: https://app.docstash.ai/evsaei
 
+The "Copy hook it pairs with" field is context for how the original reel pairs its spoken opening with the visual. It is not a copywriting template: this library and the skill are for visual hooks only.
+
 Mechanism names used throughout: Promise banner, Question card, Receipt overlay, Comparison canvas, Live UI object, Demo-first artifact, Baseline (face + caption). Six reels open with a whip-pan or fade from white; their first legible frame is at 0:00.5 and is labeled. Reel 6 uses the bank poster because reel-v6.mp4 returns 404.
 
 ### 1. The framework drop + comment gate

@@ -110,7 +110,7 @@ No visual device on frame 1. Works only when the line itself is the hook.
 | Real number, account card, before/after screenshot | Receipt overlay | Question card + receipt |
 | Two offers, two placements, two UI patterns | Comparison canvas | Receipt overlay with test result |
 | Named framework, steps, a deadline | Promise banner | Promise banner + Live UI object |
-| Question the viewer answers about themselves | Question card | Audience callout (copy) + Question card |
+| Question the viewer answers about themselves | Question card | Question card + secondary Receipt overlay |
 | Screen-recordable page, cart, dashboard, widget | Demo-first artifact | Promise banner + artifact |
 | Numbers or list of 3 formats | Demo-first artifact (numbered, unblurring) | Live UI object |
 | Only a talking head and a strong line | Baseline: face + caption | Build a card or prop first, then pick from above |
