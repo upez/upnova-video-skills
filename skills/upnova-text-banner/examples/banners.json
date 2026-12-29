@@ -1,0 +1,10 @@
+[
+  { "id": "t1", "label": "T1 Named framework", "rows": ["MY 4-PART", "UPSELL FRAMEWORK"] },
+  { "id": "t2", "label": "T2 Steps + deadline", "rows": ["5 STEPS TO AN", "UPSELL IN 14 DAYS"], "object": "top" },
+  { "id": "t3", "label": "T3 Same X, different result", "rows": ["SAME PRODUCT,", "[N]X THE ORDERS"], "object": "top" },
+  { "id": "t4", "label": "T4 The unexpected way", "rows": ["THE LAZY WAY", "TO RAISE AOV"], "object": "top" },
+  { "id": "t5", "label": "T5 Why [name] is NOT", "rows": ["WHY [BIG BRAND] DOES", "NOT DISCOUNT ANYMORE"], "object": "top" },
+  { "id": "t6", "label": "T6 Quiz question", "rows": ["WHAT IS THE MOST", "PROFITABLE UPSELL?"] },
+  { "id": "t7", "label": "T7 What level are you", "rows": ["WHAT LEVEL", "IS YOUR CART?"], "object": "top" },
+  { "id": "t8", "label": "T8 Proud but hurting", "rows": ["GROWING", "BUT BROKE?"] }
+]
