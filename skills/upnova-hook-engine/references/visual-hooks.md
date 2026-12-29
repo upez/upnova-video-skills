@@ -1,6 +1,6 @@
 # Visual Hook Library: 25 opening frames
 
-Pulled from the 25 reels in the Idea Bank (DocStash 4fr5lk). One frame per reel, the mechanism, why it works, the copy hook it pairs with, the edit path after 0:00, and an Upnova version. Live page: https://app.docstash.ai/evsaei
+Pulled from the 25 reels in the Idea Bank (https://docstash.ai/4fr5lk). Each reel has its example video, one frame, the mechanism, why it works, the copy hook it pairs with, the edit path after 0:00, and an Upnova version. Live page: https://app.docstash.ai/evsaei
 
 The "Copy hook it pairs with" field is context for how the original reel pairs its spoken opening with the visual. It is not a copywriting template: this library and the skill are for visual hooks only.
 
@@ -9,6 +9,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 1. The framework drop + comment gate
 - Source: @hormozi (54s · 7.2K likes · 3.2K comments)
 - Mechanism: Promise banner + secondary: Live UI object
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v1.mp4 · original post: https://www.instagram.com/p/DfaGTlsoI7m/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-01.jpg
 - Mock: `mocks/with-2d-blocks/reel-01.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-01.jpg` · template: `mocks/templates/reel-01.json`
 - What frame 1 does: Frame 1 already names the exact artifact and covers his chest with a saturated red block, like a book cover. You know what you will get and that it is a named framework before he says a word. The banner stays pinned, so the promise never leaves the screen.
@@ -19,6 +20,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 2. The quiz hook + receipts
 - Source: @leoxmoore (1m40s · 353 likes · 17 comments)
 - Mechanism: Question card
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v2.mp4 · original post: https://www.instagram.com/p/DeocIOrTTUo/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-02.jpg
 - Mock: `mocks/with-2d-blocks/reel-02.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-02.jpg` · template: `mocks/templates/reel-02.json`
 - What frame 1 does: The quiz lives on screen, not just in the audio, so a muted scroller is pulled into the puzzle. The handwritten sticky-note look reads like a note someone jotted instead of a designed ad. The card stays pinned while his captions deliver the 3-second guess prompt.
@@ -29,6 +31,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 3. The process reveal (eavesdrop format)
 - Source: @omar.creo (1m · 2.5K likes · 58 comments)
 - Mechanism: Demo-first artifact
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v3.mp4 · original post: https://www.instagram.com/p/De4rJ5SBSFk/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-03.jpg
 - Mock: `mocks/with-2d-blocks/reel-03.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-03.jpg` · template: `mocks/templates/reel-03.json`
 - What frame 1 does: Frame 1 sells a cinematic scene, not a talking-head tutorial: two silhouettes in a dark loft lit by one lamp. It signals "you are about to watch the real work", so viewers stay for the 0.5s hit when the flawed example thumbnail lands on top.
@@ -39,6 +42,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 4. The diagnosis, then demo (30-second fix)
 - Source: @ginyboi (30s · 8.6K likes · 65 comments)
 - Mechanism: Baseline: face + caption
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v4.mp4 · original post: https://www.instagram.com/p/De0mgVbtXE-/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-04.jpg
 - Mock: `mocks/with-2d-blocks/reel-04.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-04.jpg` · template: `mocks/templates/reel-04.json`
 - What frame 1 does: Frame 1 is only his face and a caption that has already started a sentence. It works because the sentence is a diagnosis that names the viewer's problem within 2 seconds. A hard cut to a second setup at 2.5s resets attention when the caption would otherwise sit still.
@@ -49,6 +53,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 5. The numbered toolkit + movie proof
 - Source: @adilinthewild (1m36s · 4.3K likes · 109 comments)
 - Mechanism: Baseline: face + caption
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v5.mp4 · original post: https://www.instagram.com/p/DdjWkBisPen/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-05.jpg
 - Mock: `mocks/with-2d-blocks/reel-05.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-05.jpg` · template: `mocks/templates/reel-05.json`
 - What frame 1 does: Frame 1 has zero visual device: a calm talking head at a desk, hands clasped, no caption until 0.5s. It runs on the strength of the sentence and his expression. Highest-risk pattern in the bank, and worth choosing only when the line itself is an insult plus a misdirect.
@@ -59,6 +64,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 6. The free tool stack + comment keyword
 - Source: @nick_saraev (35s · video file returns 404)
 - Mechanism: Promise banner + secondary: Demo-first artifact · bank poster; video 404 on R2
+- Example video: https://www.instagram.com/p/De4XVvXPTWY/ (Instagram post only, the Idea Bank file is missing)
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-06.jpg
 - Mock: `mocks/with-2d-blocks/reel-06.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-06.jpg` · template: `mocks/templates/reel-06.json`
 - What frame 1 does: Only the bank poster is available because the video file returns 404. The poster already does the job frame 1 should do: the headline makes the praise claim while the terminal window shows the exact tool. Same "artifact on frame 1" logic as a whiteboard or store mockup. Confirm the real first 3 seconds once the video is re-uploaded.
@@ -69,6 +75,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 7. The spec ad pitch
 - Source: @cameronmcalderon (1m24s)
 - Mechanism: Promise banner
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v7.mp4 · original post: https://www.instagram.com/p/DczjhiOsg4E/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-07.jpg
 - Mock: `mocks/with-2d-blocks/reel-07.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-07.jpg` · template: `mocks/templates/reel-07.json`
 - What frame 1 does: Frame 1 promises a concrete creative broadcast: a serif title that starts a sentence ("How I Would Direct a Commercial For...") and a spinning reel graphic that enters at 1s. The unfinished sentence is the open loop, and the cold cinematic grade signals production value for free.
@@ -79,6 +86,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 8. The free-work proof offer
 - Source: @priceisrightkid (26s)
 - Mechanism: Baseline: face + caption
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v8.mp4 · original post: https://www.instagram.com/p/DdMW7bcOmHA/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-08.jpg
 - Mock: `mocks/with-2d-blocks/reel-08.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-08.jpg` · template: `mocks/templates/reel-08.json`
 - What frame 1 does: Frame 1 is the rawest in the bank: a car selfie, eyes closed mid-blink, no caption yet. It works because the offer is specific and generous and the delivery just has to feel honest. The only design is the caption: plain line first, then the payoff words flip to yellow uppercase on the offer.
@@ -89,6 +97,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 9. The name-drop list + comment keyword
 - Source: @gigi.yaps (21s · 7.7K likes · 4.6K comments)
 - Mechanism: Baseline: face + caption
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v9.mp4 · original post: https://www.instagram.com/p/DfgZl7gRTML/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-09.jpg
 - Mock: `mocks/with-2d-blocks/reel-09.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-09.jpg` · template: `mocks/templates/reel-09.json`
 - What frame 1 does: No card, no overlay, no cut: the motion of walking does the visual work. The frame feels like a friend talking on the street at night, which lowers ad defenses. It only suits a hook that packs a dated promise and a list into one breath.
@@ -99,6 +108,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 10. The before/after remix receipts
 - Source: @ameliagonzamonte (1m03s)
 - Mechanism: Receipt overlay
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v10.mp4 · original post: https://www.instagram.com/p/DefTEMpMPak/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-10.jpg
 - Mock: `mocks/with-2d-blocks/reel-10.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-10.jpg` · template: `mocks/templates/reel-10.json`
 - What frame 1 does: The entire hook is a visual receipt: two real thumbnails side by side with the view gap as big white text. Pause anywhere in the first second and the claim still makes sense. It gives the viewer a reason to trust the teaching before she starts teaching.
@@ -109,6 +119,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 11. The viral breakdown: positioning
 - Source: @ameliagonzamonte (49s)
 - Mechanism: Receipt overlay · first clean frame after a whip-pan
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v11.mp4 · original post: https://www.instagram.com/reel/DfIaKf4sIEL/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-11.jpg
 - Mock: `mocks/with-2d-blocks/reel-11.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-11.jpg` · template: `mocks/templates/reel-11.json`
 - What frame 1 does: Three layers in one frame: her face for trust, the source clip as proof, and a hard "13.2M views" pill doing the persuading. The topic word "Positioning" is already huge before the sentence finishes. Same stamp, color, and layout every episode, so recognition costs the viewer nothing.
@@ -119,6 +130,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 12. The viral breakdown: reframe
 - Source: @ameliagonzamonte (50s · 29K likes · 130 comments)
 - Mechanism: Receipt overlay · first clean frame after a whip-pan
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v12.mp4 · original post: https://www.instagram.com/reel/DfAvqqYMnXB/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-12.jpg
 - Mock: `mocks/with-2d-blocks/reel-12.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-12.jpg` · template: `mocks/templates/reel-12.json`
 - What frame 1 does: Same franchise template as Positioning: frame 1 is the stamp with the topic word and the view count. Viewers who saw the last one already know the format, so the scroll cost is zero. The clip under the stamp shows the evidence before the explanation starts.
@@ -129,6 +141,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 13. The lazy system flex
 - Source: @ameliagonzamonte (1m10s · 3.4K likes · 87 comments)
 - Mechanism: Question card + secondary: Receipt overlay
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v13.mp4 · original post: https://www.instagram.com/reel/DekaKrwMBRC/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-13.jpg
 - Mock: `mocks/with-2d-blocks/reel-13.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-13.jpg` · template: `mocks/templates/reel-13.json`
 - What frame 1 does: Frame 1 asks a question in text while answering it with a promise ("The LAZY way to grow to 100k"). Then the receipt does the proof: a real Instagram profile card whose follower count ticks from 90.4K to 100K in the first 2 seconds. A moving number is more convincing than any spoken claim.
@@ -139,6 +152,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 14. The viral breakdown: crisis loop
 - Source: @ameliagonzamonte (44s)
 - Mechanism: Receipt overlay · first clean frame after a whip-pan
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v14.mp4 · original post: https://www.instagram.com/reel/Dc6KTdURNsv/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-14.jpg
 - Mock: `mocks/with-2d-blocks/reel-14.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-14.jpg` · template: `mocks/templates/reel-14.json`
 - What frame 1 does: Same franchise frame with an extreme source image: a hand holding a diamond earring over muddy water. The mismatch creates instant "what is happening" curiosity, and the 1.3M view pill gives permission to keep watching.
@@ -149,6 +163,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 15. The famous-name pattern interrupt
 - Source: @ameliagonzamonte (51s)
 - Mechanism: Question card + secondary: Receipt overlay
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v15.mp4 · original post: https://www.instagram.com/reel/DcR2EJ_Rmbp/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-15.jpg
 - Mock: `mocks/with-2d-blocks/reel-15.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-15.jpg` · template: `mocks/templates/reel-15.json`
 - What frame 1 does: Frame 1 opens with a question about a famous name that the viewer can verify in their head. At 0.5s the Hormozi cutout and claim card land, so the first beat works as text and as a face. The word "NOT" in the card does the contrarian work.
@@ -159,6 +174,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 16. The A/B showdown with a research verdict
 - Source: @levilayernn (54s)
 - Mechanism: Comparison canvas · first visible frame, fades in from white
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v16.mp4 · original post: https://www.instagram.com/reel/Dfp2HSAIQ03/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-16.jpg
 - Mock: `mocks/with-2d-blocks/reel-16.jpg` · no presenter, so no avatar version · template: `mocks/templates/reel-16.json`
 - What frame 1 does: No face, no room, no props: frame 1 is a clean A/B question drawn as two working phone screens. Red and black labels trigger a forced choice, and the blank white canvas stays legible at thumbnail size. Best fit for product UI or tool features.
@@ -169,6 +185,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 17. The stat-backed A/B showdown
 - Source: @levilayernn (57s)
 - Mechanism: Comparison canvas · first visible frame, fades in from white
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v17.mp4 · original post: https://www.instagram.com/reel/Dfrdu92t4WA/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-17.jpg
 - Mock: `mocks/with-2d-blocks/reel-17.jpg` · no presenter, so no avatar version · template: `mocks/templates/reel-17.json`
 - What frame 1 does: Same template as reel 16, second episode. The frame-1 question is behavioral ("make you add one more item") instead of usability, so the viewer argues with themselves before the answer. Red keyword highlights keep it readable with sound off.
@@ -179,6 +196,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 18. The "it's not 3D" demo with a comment gate
 - Source: @velvetica.studio (42s)
 - Mechanism: Demo-first artifact · first visible frame, fades in from white
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v18.mp4 · original post: https://www.instagram.com/reel/De6sr5Nt8ww/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-18.jpg
 - Mock: `mocks/with-2d-blocks/reel-18.jpg` · no presenter, so no avatar version · template: `mocks/templates/reel-18.json`
 - What frame 1 does: Frame 1 is the product demo itself, no presenter. The headline types on in huge condensed type while the store rail rotates, so "this isn't 3D" is proven visually before the narration says it. The cream canvas reads like a product launch, not an ad.
@@ -189,6 +207,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 19. The "new era" prophecy with a gated 2x2 heatmap
 - Source: @kallawaymarketing (67s · 6,757 likes · 5,428 comments)
 - Mechanism: Demo-first artifact + secondary: Promise banner
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v19.mp4 · original post: https://www.instagram.com/reel/DeMSNPixWZm/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-19.jpg
 - Mock: `mocks/with-2d-blocks/reel-19.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-19.jpg` · template: `mocks/templates/reel-19.json`
 - What frame 1 does: Frame 1 announces a thesis big enough to argue about ("we are entering the high-effort era") and immediately shows a chart that appears to prove it. The diagram fills the frame before his face, so viewers come for the data. Big headline plus red highlight stays readable at thumbnail size.
@@ -199,6 +218,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 20. The "what level are you" skill ladder
 - Source: @hormozi (48s · 15K likes · 935 comments)
 - Mechanism: Live UI object
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v20.mp4 · original post: https://www.instagram.com/reel/Df47unjuoLK/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-20.jpg
 - Mock: `mocks/with-2d-blocks/reel-20.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-20.jpg` · template: `mocks/templates/reel-20.json`
 - What frame 1 does: The frame turns the video into a self-test: a level selector lives at the top of every frame from 0:00. Viewers get an identity stake ("I am L3") and a reason to stay until their level appears. It is a UI component, not a caption, and it costs nothing to shoot.
@@ -209,6 +229,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 21. The "most X suck" teardown with UI props
 - Source: @hormozi (86s · 7,749 likes · 1,412 comments)
 - Mechanism: Promise banner + secondary: Demo-first artifact
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v21.mp4 · original post: https://www.instagram.com/reel/Df3SUd3oVhP/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-21.jpg
 - Mock: `mocks/with-2d-blocks/reel-21.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-21.jpg` · template: `mocks/templates/reel-21.json`
 - What frame 1 does: Frame 1 carries both the framework banner and the object being critiqued: his own live landing page. The viewer sees the page they are about to watch get torn apart, so the promise is concrete. The red banner never disappears, so the value of the video is labeled at every moment.
@@ -219,6 +240,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 22. The extreme-constraint playbook with a step bar
 - Source: @hormozi (69s · 16K likes · 2,765 comments)
 - Mechanism: Promise banner + secondary: Live UI object
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v22.mp4 · original post: https://www.instagram.com/reel/DfVRSAYoFPf/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-22.jpg
 - Mock: `mocks/with-2d-blocks/reel-22.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-22.jpg` · template: `mocks/templates/reel-22.json`
 - What frame 1 does: Frame 1 promises a complete named system with a deadline (14 days), and one second later the stepper shows there are exactly 5 steps. The viewer can count what they will get and watch progress light up as it happens. It turns a talking head into a structured course in one second.
@@ -229,6 +251,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 23. The big-name debrief with a hand-drawn funnel
 - Source: @ryanmagin (72s · 533 likes · 26 comments)
 - Mechanism: Promise banner + secondary: Receipt overlay
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v23.mp4 · original post: https://www.instagram.com/reel/Dg8gz4zSmR5/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-23.jpg
 - Mock: `mocks/with-2d-blocks/reel-23.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-23.jpg` · template: `mocks/templates/reel-23.json`
 - What frame 1 does: Frame 1 is a split screen: a headline that name-drops an authority with a receipt ("he gained 600K followers this year") plus a photo card, over a car-vlog "about to call him" moment. The viewer gets status and stakes instantly. The notebook look stands apart from polished talking heads.
@@ -239,6 +262,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 24. The lonely-founder callout
 - Source: @askcatgpt (58s · 2,537 likes · 308 comments)
 - Mechanism: Question card
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v24.mp4 · original post: https://www.instagram.com/reel/Dg_ESxAiM3e/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-24.jpg
 - Mock: `mocks/with-2d-blocks/reel-24.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-24.jpg` · template: `mocks/templates/reel-24.json`
 - What frame 1 does: Frame 1 separates the audience visually: the card names an emotional state ("Ambitious and lonely?") and the caption starts the exact callout. Anyone who works alone recognizes themselves before she introduces herself or pitches. Low-production setup, but the text card makes it feel designed.
@@ -249,6 +273,7 @@ Mechanism names used throughout: Promise banner, Question card, Receipt overlay,
 ### 25. The rapid-fire 3-format menu
 - Source: @dtcordonnier (13s · 6,476 likes · 231 comments)
 - Mechanism: Demo-first artifact
+- Example video: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/reel-v25.mp4 · original post: https://www.instagram.com/reel/Df2SLJ_ulLx/
 - Frame: https://pub-4a714b3354214f949ba55f52510d4624.r2.dev/website/media/optimized/ideation/hook-library/hook-frame-25.jpg
 - Mock: `mocks/with-2d-blocks/reel-25.jpg` · for avatar video, 2D blocks removed: `mocks/avatar-clean/reel-25.jpg` · template: `mocks/templates/reel-25.json`
 - What frame 1 does: Frame 1 promises three concrete things shown as three blurred thumbnails you are about to unlock. The blur creates missing information in a way a list of words cannot. The caption sets the count, so the viewer knows exactly how long to stay.
