@@ -33,7 +33,6 @@ anything:
 - `references/visual-hooks.md` (all 25 reel breakdowns: frame URL, why, copy hook, edit path, Upnova example)
 - `references/copy-families.md` (the 7 copy families, templates, source reels)
 - `references/proof-and-rules.md` (approved claims, Idea Bank rules, house-style constraints)
-- `references/example-hook-pack.md` (one complete worked example: copy this structure and depth)
 
 This is the pre-edit step. The visual hook is what the viewer sees at 0:00 and the next 2 seconds;
 the actual edit (captions, fonts, logo wall, hard cuts, claim sections, sounds, HyperFrames) belongs
@@ -186,4 +185,3 @@ session (he keeps choosing the baseline, or keeps skipping receipts), say so at 
 - `references/visual-hooks.md`: all 25 frame-1 breakdowns with frame images, why, copy hook, edit path, Upnova example.
 - `references/copy-families.md`: 7 copy families with templates and source reels.
 - `references/proof-and-rules.md`: approved claims, Idea Bank's 8 rules, house-style constraints, no em dashes.
-- `references/example-hook-pack.md`: one complete worked example.
