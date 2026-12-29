@@ -1,0 +1,20 @@
+{
+  "template": true,
+  "reel": 16,
+  "label": "16. A or B: two interactions",
+  "mechanism": "Comparison canvas",
+  "avatar": false,
+  "scene": {
+    "room": "canvas",
+    "mood": "studio",
+    "camera": {"pos": [0, 1.25, 2.6], "look": [0, 1.25, 0], "fov": 30},
+    "objects": [{"type": "phone", "at": [-0.18, 1.394, 0], "scale": 0.735}, {"type": "phone", "at": [0.18, 1.394, 0], "scale": 0.735}]
+  },
+  "overlay": [
+    {"type": "letter", "x": 292, "y": 262, "letter": "A", "text": "[OPTION A]", "tone": "green"},
+    {"type": "letter", "x": 788, "y": 262, "letter": "B", "text": "[OPTION B]"},
+    {"type": "rows", "x": 292, "y": 760, "w": 310, "h": 780, "rows": ["title", "image", "text", "item", "drawer"]},
+    {"type": "rows", "x": 788, "y": 760, "w": 310, "h": 780, "rows": ["title", "item", "text", "total"]},
+    {"type": "caption", "x": 540, "y": 1470, "text": ["[YOUR A OR B QUESTION,", "WORD BY WORD]"], "ink": true, "size": 76}
+  ]
+}

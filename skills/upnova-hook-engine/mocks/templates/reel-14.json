@@ -1,0 +1,19 @@
+{
+  "template": true,
+  "reel": 14,
+  "label": "14. Series stamp: odd image",
+  "mechanism": "Receipt overlay",
+  "avatar": true,
+  "scene": {
+    "room": "plain-wall",
+    "mood": "day",
+    "camera": {"head": {"x": 474, "y": 610, "h": 620}, "fov": 36},
+    "presenter": {"top": "#8b8f86", "hair": "#6b4a35", "longHair": true, "glasses": true, "bareArms": true, "pose": "mic-right", "hold": [null, "mic"]}
+  },
+  "overlay": [
+    {"type": "shot", "x": 540, "y": 1392, "w": 394, "h": 675, "play": true, "text": "[SOURCE CLIP]", "size": 40, "r": 4},
+    {"type": "pill", "x": 540, "y": 1650, "w": 330, "size": 42, "text": "[REAL NUMBER]"},
+    {"type": "caption", "x": 540, "y": 1000, "text": "[first words]"},
+    {"type": "caption", "x": 540, "y": 1130, "text": "[TOPIC WORD]", "size": 112, "at": 0.5}
+  ]
+}

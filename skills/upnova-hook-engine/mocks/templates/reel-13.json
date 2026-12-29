@@ -1,0 +1,17 @@
+{
+  "template": true,
+  "reel": 13,
+  "label": "13. Easy way + moving number",
+  "mechanism": "Question card + Receipt overlay",
+  "avatar": true,
+  "scene": {
+    "room": "porch",
+    "mood": "warm",
+    "camera": {"head": {"x": 516, "y": 625, "h": 600}, "fov": 36},
+    "presenter": {"top": "#5b6249", "hair": "#6b4a35", "longHair": true, "glasses": true, "bareArms": true, "pose": "mic-open", "hold": ["mic", null]}
+  },
+  "overlay": [
+    {"type": "card", "x": 540, "y": 1170, "w": 820, "text": ["[THE EASY WAY TO", "GET THE RESULT]"], "size": 66},
+    {"type": "profile", "x": 540, "y": 1450, "w": 760, "h": 230, "text": ["[NUMBER COUNTS UP]", "real account or dashboard"], "at": 1}
+  ]
+}

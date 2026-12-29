@@ -1,0 +1,18 @@
+{
+  "template": true,
+  "reel": 22,
+  "label": "22. Steps and a deadline",
+  "mechanism": "Promise banner + Live UI object",
+  "avatar": true,
+  "scene": {
+    "room": "studio",
+    "mood": "studio",
+    "camera": {"head": {"x": 640, "y": 520, "h": 560}, "fov": 34},
+    "presenter": {"top": "#33373a", "hair": "#2e2622", "beard": true, "bareArms": false, "nod": 0.15, "pose": [[-0.13, 0.87, 0.33], [0.09, 0.87, 0.34]]},
+    "props": [{"type": "desk", "color": "#5a3f30", "y": 0.8}]
+  },
+  "overlay": [
+    {"type": "banner", "x": 540, "y": 1158, "w": 890, "text": ["[5 STEPS TO GET X", "IN Y DAYS]"], "size": 78},
+    {"type": "levels", "style": "steps", "x": 540, "y": 1434, "w": 720, "count": 5, "at": 0.5}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "template": true,
+  "reel": 10,
+  "label": "10. Two results, one gap",
+  "mechanism": "Receipt overlay",
+  "avatar": true,
+  "scene": {
+    "room": "cabin",
+    "mood": "day",
+    "camera": {"head": {"x": 530, "y": 620, "h": 470}},
+    "presenter": {"top": "#a35f62", "hair": "#6b4a35", "longHair": true, "glasses": true, "bareArms": true, "pose": "mic-open", "hold": ["mic", null]}
+  },
+  "overlay": [
+    {"type": "caption", "x": 540, "y": 962, "text": "[first words]"},
+    {"type": "card", "x": 540, "y": 1134, "w": 810, "text": "[THE GAP IN ONE LINE]", "size": 66},
+    {"type": "shot", "x": 330, "y": 1470, "w": 360, "h": 450, "text": ["[RESULT A]"], "at": 0.5, "size": 46, "play": true},
+    {"type": "shot", "x": 750, "y": 1470, "w": 360, "h": 450, "text": ["[RESULT B]"], "at": 0.5, "size": 46, "play": true}
+  ]
+}

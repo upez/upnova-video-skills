@@ -1,0 +1,19 @@
+{
+  "template": true,
+  "reel": 20,
+  "label": "20. What level are you",
+  "mechanism": "Live UI object",
+  "avatar": true,
+  "scene": {
+    "room": "studio",
+    "mood": "studio",
+    "camera": {"head": {"x": 540, "y": 890, "h": 560}, "fov": 34},
+    "presenter": {"top": "#4d5157", "hair": "#2e2622", "beard": true, "bareArms": false, "pose": "chin-clasp"},
+    "props": [{"type": "desk", "color": "#26282b"}]
+  },
+  "overlay": [
+    {"type": "banner", "x": 540, "y": 326, "w": 876, "text": "[WHAT LEVEL ARE YOU?]", "size": 68},
+    {"type": "levels", "x": 540, "y": 452, "w": 876, "count": 5},
+    {"type": "caption", "x": 540, "y": 1420, "text": "[first words]"}
+  ]
+}

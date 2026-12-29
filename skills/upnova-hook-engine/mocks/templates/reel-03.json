@@ -1,0 +1,18 @@
+{
+  "template": true,
+  "reel": 3,
+  "label": "3. Eavesdrop + example",
+  "mechanism": "Demo-first artifact",
+  "avatar": true,
+  "scene": {
+    "room": "loft",
+    "mood": "night",
+    "camera": {"pos": [0, 1.35, 4.7], "look": [0, 1.33, 0], "fov": 40},
+    "people": [{"at": [-0.8, 0, -0.9], "yaw": 1.45, "top": "#2f3238", "hair": "#26211e", "pose": "talk-both"}, {"at": [0.8, 0, -0.9], "yaw": -1.45, "top": "#e6e6e2", "hair": "#26211e", "cap": "#26292c", "pose": "desk"}],
+    "props": [{"type": "block", "size": [1.1, 0.05, 0.7], "at": [0, 0.71, -0.9], "color": "#a9713a"}, {"type": "block", "size": [0.07, 0.7, 0.07], "at": [-0.5, 0.35, -0.62], "color": "#a9713a"}, {"type": "block", "size": [0.07, 0.7, 0.07], "at": [0.5, 0.35, -0.62], "color": "#a9713a"}, {"type": "block", "size": [0.42, 0.04, 0.42], "at": [-0.83, 0.42, -0.9], "color": "#4b3a30"}, {"type": "block", "size": [0.42, 0.04, 0.42], "at": [0.83, 0.42, -0.9], "color": "#4b3a30"}]
+  },
+  "overlay": [
+    {"type": "shot", "x": 540, "y": 390, "w": 860, "h": 484, "text": "[EXAMPLE TO FIX]", "at": 0.5, "size": 52, "play": true},
+    {"type": "caption", "x": 540, "y": 1263, "text": "[first word]"}
+  ]
+}

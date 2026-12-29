@@ -1,0 +1,17 @@
+{
+  "template": true,
+  "reel": 8,
+  "label": "8. Car selfie offer",
+  "mechanism": "Baseline: face + caption",
+  "avatar": true,
+  "scene": {
+    "room": "car",
+    "mood": "day",
+    "camera": {"head": {"x": 500, "y": 620, "h": 640}, "fov": 52, "height": -0.05},
+    "presenter": {"top": "#2c3037", "hair": "#a77f4d", "pose": [[-0.2, 0.7, 0.22], [0.36, 1.36, 0.22]], "bareArms": true, "tilt": 0.06}
+  },
+  "overlay": [
+    {"type": "caption", "x": 540, "y": 1380, "text": "[PLAIN FIRST LINE]", "at": 0.5},
+    {"type": "banner", "x": 540, "y": 1530, "w": 560, "text": "[THE OFFER]", "size": 84, "at": 1.5}
+  ]
+}

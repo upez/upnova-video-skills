@@ -1,0 +1,19 @@
+{
+  "template": true,
+  "reel": 18,
+  "label": "18. The demo is the hook",
+  "mechanism": "Demo-first artifact",
+  "avatar": false,
+  "scene": {
+    "room": "canvas",
+    "mood": "studio",
+    "roomOptions": {"color": "#ece8e4"},
+    "camera": {"pos": [0, 1.25, 2.6], "look": [0, 1.25, 0], "fov": 30},
+    "objects": [{"type": "rail", "at": [0, 1.09, 0], "scale": 0.726}]
+  },
+  "overlay": [
+    {"type": "pill", "x": 540, "y": 205, "w": 330, "tone": "dark", "text": "[LABEL CHIP]", "size": 38},
+    {"type": "caption", "x": 540, "y": 400, "text": ["[BIG HEADLINE", "TYPES ON]"], "size": 130, "ink": true},
+    {"type": "pill", "x": 540, "y": 1505, "w": 420, "text": "[STORE BUTTON]", "tone": "green", "size": 38}
+  ]
+}

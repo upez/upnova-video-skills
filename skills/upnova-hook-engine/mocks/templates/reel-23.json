@@ -1,0 +1,22 @@
+{
+  "template": true,
+  "reel": 23,
+  "label": "23. Notebook over car",
+  "mechanism": "Promise banner + Receipt overlay",
+  "avatar": true,
+  "window": {"x": 0, "y": 1200, "w": 1080, "h": 720, "r": 0, "sx": 0, "sy": 510, "scale": 1},
+  "scene": {
+    "room": "car",
+    "mood": "day",
+    "camera": {"head": {"x": 585, "y": 760, "h": 290}, "fov": 46},
+    "presenter": {"top": "#6c7276", "hair": "#26211f", "cap": "#6f6b4a", "pose": "talk-both"}
+  },
+  "overlay": [
+    {"type": "paper", "x": 540, "y": 600, "w": 1080, "h": 1200, "behind": true},
+    {"type": "caption", "x": 540, "y": 340, "text": ["[WHAT I TOLD", "THE PERSON]"], "size": 96, "ink": true, "behind": true},
+    {"type": "caption", "x": 540, "y": 492, "text": "[(why they matter)]", "size": 54, "ink": true, "behind": true},
+    {"type": "shot", "x": 540, "y": 825, "w": 500, "h": 520, "frame": 22, "r": 10, "tilt": -0.03, "text": "[THEIR PHOTO]", "size": 46, "behind": true},
+    {"type": "caption", "x": 540, "y": 1146, "text": "[first words]", "ink": true, "behind": true},
+    {"type": "profile", "x": 300, "y": 1770, "w": 500, "h": 170, "text": ["[PROFILE CARD]", "real screenshot"], "size": 40, "at": 1}
+  ]
+}

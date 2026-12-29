@@ -1,0 +1,19 @@
+{
+  "template": true,
+  "reel": 11,
+  "label": "11. Series stamp: principle",
+  "mechanism": "Receipt overlay",
+  "avatar": true,
+  "scene": {
+    "room": "kitchen",
+    "mood": "warm",
+    "camera": {"head": {"x": 516, "y": 597, "h": 600}, "fov": 36},
+    "presenter": {"top": "#3c4440", "hair": "#6b4a35", "longHair": true, "glasses": true, "bareArms": true, "cap": "#d9cdb4", "pose": "mic-right", "hold": [null, "mic"]}
+  },
+  "overlay": [
+    {"type": "shot", "x": 540, "y": 1308, "w": 374, "h": 548, "play": true, "text": "[SOURCE CLIP]", "size": 40, "r": 4},
+    {"type": "pill", "x": 540, "y": 1645, "w": 404, "size": 50, "text": "[REAL NUMBER]"},
+    {"type": "caption", "x": 540, "y": 1000, "text": "[first words]"},
+    {"type": "caption", "x": 540, "y": 1125, "text": "[TOPIC WORD]", "size": 112, "at": 0.5}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "template": true,
+  "reel": 1,
+  "label": "1. Framework banner",
+  "mechanism": "Promise banner + Live UI object",
+  "avatar": true,
+  "scene": {
+    "room": "studio",
+    "mood": "studio",
+    "camera": {"head": {"x": 590, "y": 510, "h": 450}},
+    "presenter": {"top": "#2c2f33", "hair": "#2e2622", "beard": true, "bareArms": true, "pose": "desk", "nod": 0.12},
+    "props": [{"type": "desk", "color": "#4d3a30"}]
+  },
+  "overlay": [
+    {"type": "banner", "x": 540, "y": 1072, "w": 870, "text": ["[NAME OF YOUR", "5-PART FRAMEWORK]"], "size": 78}
+  ]
+}

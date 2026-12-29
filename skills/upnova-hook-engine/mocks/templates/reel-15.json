@@ -1,0 +1,19 @@
+{
+  "template": true,
+  "reel": 15,
+  "label": "15. Famous name claim",
+  "mechanism": "Question card + Receipt overlay",
+  "avatar": true,
+  "scene": {
+    "room": "dining",
+    "mood": "day",
+    "camera": {"head": {"x": 519, "y": 555, "h": 650}, "fov": 36},
+    "presenter": {"top": "#8a7f78", "hair": "#6b4a35", "longHair": true, "glasses": true, "bareArms": true, "pose": "mic-left", "hold": ["mic", null]},
+    "props": [{"type": "desk", "color": "#a9804f"}]
+  },
+  "overlay": [
+    {"type": "caption", "x": 540, "y": 1017, "text": "[first words]"},
+    {"type": "person", "x": 540, "y": 1760, "w": 330, "h": 400, "text": ["[NAME]"], "at": 0.5},
+    {"type": "card", "x": 540, "y": 1420, "w": 860, "text": ["[WHY A KNOWN NAME", "IS NOT DOING X]"], "size": 66, "at": 0.5}
+  ]
+}

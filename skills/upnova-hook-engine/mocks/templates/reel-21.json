@@ -1,0 +1,18 @@
+{
+  "template": true,
+  "reel": 21,
+  "label": "21. Teardown with the page",
+  "mechanism": "Promise banner + Demo-first artifact",
+  "avatar": true,
+  "scene": {
+    "room": "lounge",
+    "mood": "day",
+    "camera": {"head": {"x": 600, "y": 580, "h": 480}},
+    "presenter": {"top": "#4c4f4a", "hair": "#2e2622", "beard": true, "bareArms": false, "cap": "#26282b", "pose": "lap", "pants": "#5a6b85"},
+    "props": [{"type": "stool"}]
+  },
+  "overlay": [
+    {"type": "banner", "x": 540, "y": 226, "w": 916, "text": ["[MY FRAMEWORK FOR", "FIXING THE THING]"], "size": 74},
+    {"type": "browser", "x": 556, "y": 1430, "w": 898, "h": 474, "text": "[THE REAL PAGE OR CART]", "size": 50}
+  ]
+}
