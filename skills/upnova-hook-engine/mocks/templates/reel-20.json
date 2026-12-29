@@ -1,0 +1,16 @@
+{
+  "reel": 20,
+  "label": "20. What level are you",
+  "mechanism": "Live UI object",
+  "avatar": true,
+  "scene": {
+    "camera": {"head": {"x": 540, "y": 890, "h": 560}, "fov": 34},
+    "presenter": {"pose": "chin-clasp"},
+    "props": [{"type": "desk"}]
+  },
+  "overlay": [
+    {"type": "banner", "x": 540, "y": 326, "w": 876, "text": "[WHAT LEVEL ARE YOU?]", "size": 68},
+    {"type": "levels", "x": 540, "y": 452, "w": 876},
+    {"type": "caption", "x": 540, "y": 1420, "text": "[first words]"}
+  ]
+}

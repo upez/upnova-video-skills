@@ -1,0 +1,16 @@
+{
+  "reel": 12,
+  "label": "12. Series stamp: reframe",
+  "mechanism": "Receipt overlay",
+  "avatar": true,
+  "scene": {
+    "camera": {"head": {"x": 516, "y": 680, "h": 620}, "fov": 36},
+    "presenter": {"pose": "chin-left"}
+  },
+  "overlay": [
+    {"type": "shot", "x": 541, "y": 1316, "w": 303, "h": 411, "play": true, "text": "[SOURCE CLIP]", "size": 40, "r": 4},
+    {"type": "pill", "x": 541, "y": 1575, "w": 370, "size": 46, "text": "[REAL NUMBER]"},
+    {"type": "caption", "x": 540, "y": 1010, "text": "[first words]"},
+    {"type": "caption", "x": 540, "y": 1145, "text": "[TOPIC WORD]", "size": 112, "at": 0.5}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "reel": 2,
+  "label": "2. Quiz card",
+  "mechanism": "Question card",
+  "avatar": true,
+  "scene": {
+    "camera": {"head": {"x": 560, "y": 1040, "h": 780}, "fov": 42},
+    "presenter": {"pose": "desk"}
+  },
+  "overlay": [
+    {"type": "card", "x": 540, "y": 418, "w": 700, "text": ["[YOUR QUESTION,", "4 TO 8 WORDS?]"], "size": 82},
+    {"type": "caption", "x": 540, "y": 1492, "text": "[first words]"}
+  ]
+}

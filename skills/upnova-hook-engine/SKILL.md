@@ -1,6 +1,6 @@
 ---
 name: upnova-hook-engine
-description: "Generate VISUAL hooks for an Upnova video brief: 3 frame-1 visual hook options, each written as a frame-1 layout spec with the mechanism name, why it fits, the source reel from the Visual Hook Library, the assets needed, and the on-screen edit path for the first 3 seconds. Use when the editor has a video brief and needs visual hooks, asks for a 'visual hook pack', 'hook engine', 'visual hooks for this brief', 'what should my first frame be', 'what do I put on screen at 0:00', 'how do I visualize this hook', or wants to learn to spot visual hook mechanisms (coach mode, quiz me, teach me visual hooks). This skill does NOT write, rewrite, or adjust copywriting hooks or spoken lines: the copy line comes into the brief and the skill designs what is on screen to make it land. Runs before the edit: the chosen visual hook then goes into upnova-reels-video to build the actual edit."
+description: "Generate VISUAL hooks for an Upnova video brief: 3 frame-1 visual hook options, each written as a frame-1 layout spec with the mechanism name, why it fits, the source reel from the Visual Hook Library, the assets needed, the on-screen edit path for the first 3 seconds, and a mock picture of each option (a generic faceless 3D block figure with flat 2D blocks on top, plus a version without the 2D blocks for avatar video generation). Use when the editor has a video brief and needs visual hooks, asks for a 'visual hook pack', 'hook engine', 'visual hooks for this brief', 'what should my first frame be', 'what do I put on screen at 0:00', 'how do I visualize this hook', or wants to learn to spot visual hook mechanisms (coach mode, quiz me, teach me visual hooks). This skill does NOT write, rewrite, or adjust copywriting hooks or spoken lines: the copy line comes into the brief and the skill designs what is on screen to make it land. Runs before the edit: the chosen visual hook then goes into upnova-reels-video to build the actual edit."
 ---
 
 # Upnova Hook Engine
@@ -31,6 +31,7 @@ The pack contains:
 - One recommended option with a beat-by-beat 0:00 to 0:10 **on-screen** edit plan.
 - The visual mechanisms being stolen, with source reel numbers from the Visual Hook Library.
 - One untested stretch visual idea.
+- **A mock picture of each of the 3 options**, so the editor picks by looking, not by reading.
 
 ### Scope rule: visual hooks only
 
@@ -56,6 +57,7 @@ anything:
 - `references/visual-hooks.md` (all 25 reel breakdowns: frame URL, why, the copy line it pairs with,
   edit path, Upnova example)
 - `references/proof-and-rules.md` (approved claims, Idea Bank rules, house-style constraints)
+- `references/mocks.md` (the mock template for each reel, how to adapt and render one, and the avatar rule)
 
 This is the pre-edit step. The visual hook is what the viewer sees at 0:00 and the next 2 seconds;
 the actual edit (captions, fonts, logo wall, hard cuts, claim sections, sounds, HyperFrames) belongs
@@ -97,7 +99,7 @@ the way the library does ("Promise banner + Live UI object").
 
 ## Step 3: Write the Visual Hook Pack
 
-Output it in chat as one clean markdown document. No preamble, no "here is your hook pack". Use
+Make the 3 mocks first (Step 4), then send the pack with its pictures. Output it in chat as one clean markdown document. No preamble, no "here is your hook pack". Use
 this structure exactly:
 
 ```
@@ -114,6 +116,8 @@ this structure exactly:
 - **Why it fits:** <tied to the brief and to the asset he actually has>
 - **Source:** Visual Hook Library reel <n> (<title>) · <frame-1 URL>
 - **Assets needed:** <what to shoot, screen-record, or mock; can he do it today, or what is missing>
+- **Mock:** <the picture with 2D blocks, shown right here>
+- **For avatar video:** <path of the avatar-clean picture, 2D blocks removed; or "no presenter in this option">
 
 ... 3 total, at least 2 different mechanisms, only one marked (recommended)
 
@@ -151,7 +155,37 @@ this structure exactly:
 - Cite the source reel number for every option. Stretch options are flagged as new.
 - Write for this brief. If an option could be pasted onto any other video, rewrite the layout.
 
-## Step 4: Check before sending
+## Step 4: Mock every option (required)
+
+Never ask the editor to pick from text alone. Every option in the pack, all 3, comes with a picture.
+Read `references/mocks.md`, then for each option:
+
+1. Copy the matching reel's template from `mocks/templates/reel-NN.json` into the project, for
+   example `hook-packs/mocks/<slug>/v1.json`.
+2. Change the pose, framing and 2D blocks to match the option you wrote: same object, same place, same
+   number of text rows, same entry time. The words themselves stay in the written option: the mock
+   draws every row of text as a plain bar.
+3. Render all three:
+   `node <this skill's folder>/scripts/mock/render.mjs hook-packs/mocks/<slug> --out hook-packs/mocks/<slug>/out --sheet --cols 3`
+4. Look at every picture yourself. Fix blocks that cover the head, blocks that overlap by accident,
+   and anything that doesn't match the written option.
+5. Show the `with-2d-blocks` pictures in the reply (attach or send the files; a path alone is not
+   showing them), then ask for the pick.
+
+**Keep mocks super generic.** Anything specific gets copied by video models.
+
+- Blocks only. Never use existing footage, a still, or a photo of a person, including the library's
+  frame images.
+- One plain grey figure: no face, hair, clothes, gender or other features.
+- No background or room. The setting is written in the option, not drawn.
+- 2D blocks show that there is text, a picture or a button there. They never show real words,
+  numbers or logos.
+
+**Avatar video generation: the 2D blocks must be removed.** Only ever give a video or image model the
+`avatar-clean` picture. If the 2D blocks go in, the model bakes bars and cards into the footage
+and the real ones can't be edited. The banner, cards and captions are added afterwards, in the edit.
+
+## Step 5: Check before sending
 
 Run this list silently before replying:
 
@@ -162,6 +196,8 @@ Run this list silently before replying:
 4. Every option cites a library reel, or sits in Stretch as untested.
 5. Zero invented numbers, names, or merchant results on screen.
 6. The 0:00 to 0:10 visual plan matches the recommended visual hook's mechanism.
+7. All 3 options have a mock picture in the reply, made of blocks, and each matches its written layout.
+8. Anything marked for avatar video points to `avatar-clean`, never to `with-2d-blocks`.
 
 If any check fails, fix it before replying.
 
@@ -185,7 +221,8 @@ session (he keeps choosing the baseline, or keeps skipping receipts), say so at 
 ## Iterating on a pack
 
 - "Another visual" or "different mechanism": same brief and same copy line, pick a different
-  mechanism from the Step 2 table.
+  mechanism from the Step 2 table. A new option gets its own mock.
+- A layout change ("move the card up", "bigger"): edit that option's spec, render again, show the picture.
 - "Make it more visual" or "less text": adjust the layout, object, and caption emphasis. Do not
   rewrite the spoken line.
 - "Make it for a different platform": adjust length and frame-1 layout, keep the mechanism if it
@@ -201,4 +238,5 @@ session (he keeps choosing the baseline, or keeps skipping receipts), say so at 
 
 - `references/mechanisms.md`: the 6 visual mechanisms plus baseline, when to use each, assets needed, reel index.
 - `references/visual-hooks.md`: all 25 frame-1 breakdowns with frame images, why, the copy line each reel pairs with, edit path, Upnova example.
+- `references/mocks.md`: mock templates for all 25 reels, spec format, render command, avatar rule.
 - `references/proof-and-rules.md`: approved claims, Idea Bank's 8 rules, house-style constraints, no em dashes.

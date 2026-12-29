@@ -1,0 +1,16 @@
+{
+  "reel": 25,
+  "label": "25. Three blurred thumbnails",
+  "mechanism": "Demo-first artifact",
+  "avatar": true,
+  "scene": {
+    "camera": {"head": {"x": 290, "y": 510, "h": 350}},
+    "presenter": {"standing": true, "pose": "hand-up", "yaw": 0.12}
+  },
+  "overlay": [
+    {"type": "shot", "x": 750, "y": 328, "w": 492, "h": 274, "blur": true, "r": 6},
+    {"type": "shot", "x": 620, "y": 700, "w": 232, "h": 424, "blur": true, "r": 6},
+    {"type": "shot", "x": 878, "y": 700, "w": 232, "h": 424, "blur": true, "r": 6},
+    {"type": "caption", "x": 540, "y": 1240, "text": "[3 TYPES OF X]", "size": 84}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "reel": 19,
+  "label": "19. New era headline + chart",
+  "mechanism": "Demo-first artifact + Promise banner",
+  "avatar": true,
+  "window": {"x": 87, "y": 1437, "w": 906, "h": 483, "r": 36, "sx": 0, "sy": 582, "scale": 0.839, "pop": true},
+  "scene": {
+    "camera": {"head": {"x": 540, "y": 640, "h": 370}, "fov": 32},
+    "presenter": {"pose": "point-up"}
+  },
+  "overlay": [
+    {"type": "card", "x": 540, "y": 250, "w": 860, "text": ["[THE NEW ERA", "YOU ARE CALLING]"], "size": 80, "at": 0.5, "behind": true},
+    {"type": "timeline", "x": 540, "y": 972, "w": 900, "ticks": [230, 540, 850], "behind": true},
+    {"type": "shot", "x": 230, "y": 745, "w": 200, "h": 300, "text": "[EXAMPLE]", "size": 32, "behind": true},
+    {"type": "shot", "x": 540, "y": 745, "w": 200, "h": 300, "text": "[EXAMPLE]", "size": 32, "behind": true},
+    {"type": "shot", "x": 850, "y": 745, "w": 200, "h": 300, "text": "[EXAMPLE]", "size": 32, "behind": true},
+    {"type": "caption", "x": 540, "y": 1240, "text": "[first word]", "behind": true}
+  ]
+}

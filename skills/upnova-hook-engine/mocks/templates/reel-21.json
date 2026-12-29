@@ -1,0 +1,14 @@
+{
+  "reel": 21,
+  "label": "21. Teardown with the page",
+  "mechanism": "Promise banner + Demo-first artifact",
+  "avatar": true,
+  "scene": {
+    "camera": {"head": {"x": 600, "y": 580, "h": 480}},
+    "presenter": {"pose": "lap"}
+  },
+  "overlay": [
+    {"type": "banner", "x": 540, "y": 226, "w": 916, "text": ["[MY FRAMEWORK FOR", "FIXING THE THING]"], "size": 74},
+    {"type": "browser", "x": 556, "y": 1430, "w": 898, "h": 474, "text": "[THE REAL PAGE OR CART]", "size": 50}
+  ]
+}

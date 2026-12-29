@@ -1,0 +1,14 @@
+{
+  "reel": 4,
+  "label": "4. Diagnosis to camera",
+  "mechanism": "Baseline: face + caption",
+  "avatar": true,
+  "scene": {
+    "camera": {"head": {"x": 624, "y": 825, "h": 620}, "fov": 36},
+    "presenter": {"pose": [[-0.17, 0.99, 0.3], [0.17, 0.78, 0.34]]}
+  },
+  "overlay": [
+    {"type": "arrow", "x": 330, "y": 330, "w": 520, "text": "[WHO THIS IS FOR]", "at": 1, "to": [560, 520], "size": 44},
+    {"type": "caption", "x": 540, "y": 1344, "text": "[FIRST WORDS OF THE LINE]"}
+  ]
+}

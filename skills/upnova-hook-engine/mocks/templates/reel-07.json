@@ -1,0 +1,15 @@
+{
+  "reel": 7,
+  "label": "7. Unfinished title",
+  "mechanism": "Promise banner",
+  "avatar": true,
+  "scene": {
+    "camera": {"head": {"x": 550, "y": 725, "h": 390}, "height": -0.12, "angle": -0.22},
+    "presenter": {"yaw": -0.3, "lean": 0.12, "pose": [[-0.1, 0.98, 0.3], [0.3, 0.82, 0.3]]},
+    "props": [{"type": "desk", "x": -0.3}]
+  },
+  "overlay": [
+    {"type": "disc", "x": 120, "y": 985, "w": 360, "at": 1},
+    {"type": "caption", "x": 540, "y": 1185, "text": ["[UNFINISHED TITLE:", "HOW I WOULD...]"], "size": 88}
+  ]
+}
