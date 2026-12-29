@@ -8,6 +8,7 @@ Agent skills for making Upnova ads and Instagram Reels in HyperFrames:
 | `upnova-illustrations` | The library of drop-in animated sections (stat count-ups, charts, checklists, phone feature shots, 3D report, testimonials, reviews...) plus all shared assets and the script that fetches them. |
 | `talking-head-prompt` | Prompts for AI talking-head clips on fal (Wan 3.0 Prime). Starts from an approved fal request ID, keeps its settings and fixed blocks, and rewrites the script-bound lines (spoken line, pacing, gestures, face and sound cues) for a new script. Includes the approved golden take. |
 | `report-edit` | Run after an editing session to capture the editor's feedback prompts (text and images), group them into goals, and turn what worked into concrete suggestions for improving the edit skill. Writes the report plus a zip to `report-edit/` inside the project. |
+| `upnova-hook-engine` | Run before the edit on a video brief. Generates visual hooks only: 3 frame-1 visual hook options, each a frame-1 layout spec with the mechanism, why it fits, the source reel from the Visual Hook Library (25 reels), the assets needed, and the 0:00-0:10 on-screen edit path. Does not write or adjust the copy hook. Also has a coach mode for learning the six visual hook mechanisms. |
 
 ## Install
 
