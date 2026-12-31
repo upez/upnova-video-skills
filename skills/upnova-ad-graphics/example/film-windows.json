@@ -1,0 +1,29 @@
+{
+  "seconds": 26,
+  "style": "windows",
+  "shop": { "name": "your store" },
+  "banner": { "rows": ["Your banner goes here"], "until": 2 },
+  "captions": [[2, 2.9, "Introduce a"], [3, 4.4, "bundle builder deal."], [4.5, 5.4, "Buy 2,"], [5.4, 6.4, "save 10%."], [6.5, 7.3, "Buy 3,"], [7.3, 8.4, "save 15%."], [8.5, 9.3, "A banner will"], [9.3, 11.1, "float away"], [11.2, 12.7, "inside the cart."], [12.8, 14.4, "1 item away"], [14.5, 17, "the discounted price"], [17.1, 18.4, "our team to build"], [18.4, 20.6, "a personalized upsell strategy"], [21, 22.8, "comment “upsell”,"], [23, 26, "Completely free."]],
+  "windows": [
+    { "widget": "cart", "from": 0, "to": 2.3, "enter": "none", "leave": "top", "views": [{ "size": "top" }], "changes": [{ "at": 1, "set": { "items": 2 } }] },
+    { "widget": "bundle-builder", "from": 2.9, "to": 8.4, "enter": "right",
+      "data": { "order": [1, 2, 3, 4] },
+      "changes": [{ "at": 4.6, "set": { "items": 2 } }, { "at": 6.6, "set": { "items": 3 } }],
+      "views": [{ "top": 100 }, { "at": 4.75, "focus": "deal", "across": "slots", "w": 230 }, { "at": 5.95, "top": 330 }, { "at": 6.75, "focus": "deal", "across": "slots", "w": 230 }, { "at": 7.75, "size": "small", "focus": "deal", "across": "slots", "w": 230 }],
+      "clicks": [{ "part": "add-2", "at": 4.6 }, { "part": "add-3", "at": 6.6 }],
+      "boxes": [{ "part": "deal", "from": 5.25, "to": 5.9 }, { "part": "deal", "from": 7.25, "to": 7.7 }],
+      "hide": [{ "parts": ["products"], "from": 4.98, "to": 6.15 }, { "parts": ["products"], "from": 6.98 }],
+      "chips": [{ "text": "{percent} off", "from": 5.3, "to": 5.95 }, { "text": "{percent} off", "from": 7.3, "to": 8.1 }] },
+    { "widget": "shop-page", "from": 8.5, "to": 11.1, "enter": "top",
+      "views": [{ "top": 0 }, { "at": 9.5, "move": 0.6, "top": 250 }, { "at": 10.2, "move": 0.6, "top": 500 }],
+      "boxes": [{ "part": "banner-text", "from": 9, "to": 9.45 }] },
+    { "widget": "cart", "from": 11.2, "to": 17,
+      "views": [{ "top": 0 }, { "at": 12.7, "focus": "next-tier", "across": "deal-title", "w": 280 }, { "at": 14.3, "focus": "offer-price-1", "w": 230 }, { "at": 15.9, "size": "small", "focus": "offer-price-1", "w": 230 }],
+      "boxes": [{ "part": "deal", "from": 11.7, "to": 12.65 }, { "part": "next-tier", "from": 13.2, "to": 14.25 }, { "part": "offer-price-1", "from": 14.8, "to": 15.85 }] },
+    { "widget": "report", "from": 17.1, "to": 26, "leave": "none",
+      "views": [{ "top": 0 }, { "at": 18.4, "move": 0.5, "focus": "strategy", "w": 400 }, { "at": 20.4, "size": "strip", "focus": "goal", "w": 400 }],
+      "boxes": [{ "part": "strategy", "from": 19, "to": 20.35 }] },
+    { "widget": "comment-box", "from": 21, "to": 26, "leave": "none", "changes": [{ "at": 21.4, "take": 0.5, "set": { "typed": 1 } }] }
+  ],
+  "sounds": [[2.05, "chime"], [5.3, "tick"], [7.3, "tick"], [17.2, "tick"], [21.9, "tick"]]
+}
