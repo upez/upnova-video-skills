@@ -1,7 +1,7 @@
 # The draft kit
 
-`scripts/kit` turns a `film.json` into a silent 1080x1920, 30fps draft: stand-in presenter, captions, widgets, grid
-and circles. It is for drafts. Final captions and footage belong to `upnova-reels-video`.
+`scripts/kit` turns a `film.json` into a 1080x1920 draft: stand-in presenter, captions, widgets, grid and circles.
+Silent and 30fps, unless windows style uses a filmed clip or sounds. It is for drafts. Final captions and footage belong to `upnova-reels-video`.
 
 ```
 node scripts/kit/render.mjs film.json --widgets --out widgets.png     # every widget whole, with this film's shop
@@ -26,7 +26,12 @@ recording or a screenshot. They are written for this skill to look like Upnova's
 | `cart` | Cart with the deal bar on top and the cross-sell below | `items` in the cart | `header`, `count`, `deal`, `deal-title`, `deal-bar`, `next-tier`, `tier-1`, `item-1`, `item-price-1`, `cross-sell`, `checkout`, and every cross-sell part |
 | `cross-sell` | The cross-sell row alone | `items` in the cart | `headline`, `offer-1`, `offer-tag-1`, `offer-price-1`, `old-offer-price-1`, `offer-add-1` |
 | `shop-page` | A shop's home page with a deal banner | nothing, scroll it | `banner`, `banner-text`, `logo`, `product-1` |
+| `report` | The upsell report made for one brand | nothing, scroll it | `hero`, `brand`, `brief`, `goal`, `strategy`, `offers`, `offer-1` |
+| `picture` | A real Upnova screen, from a picture | nothing | the ones you name |
 | `comment-box` | A comment being typed, over the presenter | `typed`, 0 to 1 | `text`, `send` |
+
+`picture` is for a finished ad: `"data": { "image": "report.png", "parts": { "strategy": [120, 840, 900, 210] } }`. Parts are left,
+top, width and height in the picture's own pixels. It can't follow a new deal, so take a new picture when the deal changes.
 
 Numbered parts go up (`slot-2`, `item-3`). A wrong name stops the render and lists the parts there are.
 
@@ -36,10 +41,10 @@ the editor describes or shows you. Don't paste code from Upnova's private widget
 
 ## film.json
 
-Times are film seconds. `example/film.json` (card) and `example/film-canvas.json` (canvas) tell the same short
-story in both styles and run as they are. The cross-sell shows inside the cart.
+Times are film seconds. `example/film.json` (card), `example/film-canvas.json` (canvas) and
+`example/film-windows.json` (windows) tell the same short story and run as they are. The cross-sell shows inside the cart.
 
-### In both styles
+### In every style
 
 - **shop**: used by every widget. `name`, `currency`, `locale`, `brand` and `sale` colours, `tiers`
   (`{ "quantity": 2, "percent": 10 }`) and `products`: `name`, `price`, and either a flat `shape` (`candle`, `mug`,
@@ -61,7 +66,7 @@ story in both styles and run as they are. The cross-sell shows inside the cart.
     side to side on another part, so the words around the detail aren't cut. `"top": 0` is for a wide shot.
     Later views need `at`, and `move` for how long the slide takes.
   - **circles**: `{ "part": "deal", "from": 5.5, "to": 6.2 }`. It measures the part and fits itself around it.
-  - **hide**: `{ "parts": ["products"], "from": 4.6 }` removes stray bits at the edge of a zoom. Hide something only
+  - **hide**: `{ "parts": ["products"], "from": 4.6 }` removes stray bits at the edge of a zoom (`to` brings them back). Hide something only
     while it is out of view, or it will blink.
 
 Where the view goes past the widget's real edge, the grid shows. So a detail near the top can still be centred.
@@ -97,3 +102,42 @@ deal. They work beside `bundle-builder` (what the bundle saves so far), `cart` a
 
 **Changed the shop or the deal?** Circles, notes and the camera find their parts again. Still run `--check`: a longer price
 can make a note too wide for its picture. And change the captions if the numbers in the script changed.
+
+### Windows style (`"style": "windows"`)
+
+No `shots`: everything is under **windows**, the comment box too. Each has `widget`, `from`, `to`, and `data`, `state`,
+`changes`, `hide` as in card style, plus:
+
+- **enter**, **leave**: `left`, `right`, `top`, `bottom` or `none`. It comes in from the bottom and leaves to the left if left
+  out. The last windows usually get `"leave": "none"`.
+- **views**: as in card style, `focus`, `across`, `w`, `top`, and later views with `at` and `move`. A view can also have a
+  **size**, which is kept until the next one changes it:
+
+  | `size` | Where |
+  |---|---|
+  | `big` (default) | In front of the presenter, 1000 x 900 |
+  | `small` | Top left, beside the head, 500 x 450 |
+  | `top` | On the wall behind the head, 1000 x 740 |
+  | `strip` | On the wall above the head, 1000 x 366, with room for the comment box below |
+
+- **boxes**: `{ "part": "deal", "from": 5.2, "to": 5.9 }`, the dashed red box. A window moves for 0.45s after `at`, so start
+  the box after that.
+- **clicks**: `{ "part": "add-2", "at": 4.6 }`. The cursor comes, clicks and goes. Put the `change` at the same second.
+- **chips**: `{ "text": "{percent} off", "from": 5.3, "to": 5.9 }`, the green result. `{percent}` and `{saved}` come from the widget.
+
+In the film itself:
+
+- **banner**: one frosted strip. `"y": 500` moves it, so it touches the hair but no word is behind the head.
+- **sounds**: `[[2.05, "chime"], [5.3, "tick"]]`, the second of the loudest instant. They were made with
+  [Earshot](https://github.com/Leonxlnx/earshot), and follow the loudness of the clip's voice.
+- **footage**: the filmed presenter instead of the grey figure. Cut them out once, about 5 seconds per second of video:
+
+  ```
+  pip install onnxruntime numpy
+  python3 scripts/cutout.py clip.mp4 cutout/
+  ```
+
+  Then `"footage": "cutout"`, or `{ "dir": "cutout", "crop": { "x": 60, "y": 0, "w": 600 } }` to come closer (in pixels of the cut-out
+  frames, height follows from 9:16). The draft takes the clip's own voice and frame rate. The script downloads a
+  matting model once ([Robust Video Matting](https://github.com/PeterL1n/RobustVideoMatting), GPL-3.0). The clip never leaves the computer.
+  Keep `cutout/` out of this repo.

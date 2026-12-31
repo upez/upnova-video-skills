@@ -42,7 +42,15 @@ One thing on screen at a time, with a red circle and no notes. It is quieter and
 **Pick card when** the ad shows only one thing, when the script races from thing to thing, or when the presenter is filmed
 too close to fit in the bottom half.
 
-You can switch later. The lines that get a graphic stay the same.
+### Windows
+
+![Windows style: four frames with store windows behind and in front of the presenter](images/style-windows.jpg)
+
+The presenter fills the picture. Store windows fly in over them, a big cursor clicks, a dashed red box marks the detail, and the
+last window stays on the wall behind their head. It has a soft chime and a few quiet ticks.
+
+**Pick windows when** the ad walks through a store quickly and the presenter is filmed with clear wall above their head.
+For the finished ad, have pictures of the real Upnova screens ready: the drawn ones are only for the draft.
 
 ## Check the plan
 
@@ -52,6 +60,7 @@ The plan is the cheap moment to change things. Look at:
 - **Circle.** Is that the exact detail the line is about?
 - **Note** (canvas only). Does it add something, in a few words?
 - **Close calls.** Claude lists the lines it wasn't sure about.
+- **Style.** You can still switch. The lines that get a graphic stay the same.
 
 Reply in your own words: "line 9 should show the banner, not the cart". Say **"yes, build it"** when it's right. A question
 doesn't count as a yes, so nothing gets built by accident.
@@ -70,14 +79,15 @@ Everything on screen is drawn, not recorded, so all of it can change:
 | Notes | "Change *out of sight* to *gone!*" |
 | Where to look | "Circle the old price instead" |
 | Timing | "Zoom in earlier, on *1 item away*" |
-| The style | "Try this in card style" |
+| The style | "Try this in card style", "Try this in windows style" |
+| Sounds (windows) | "No sounds", "Only the chime" |
 
 The discounts, totals and "1 more for 10% off" are worked out for you, and the circles and camera find their place again.
 
 These are ready to use, with made-up products: bundle page, cart with a deal bar, cross-sell row, shop page with a banner,
-and a comment box. Need something else, like a free gift bar? Ask, and Claude adds it.
+upsell report, and a comment box. Need something else, like a free gift bar? Ask, and Claude adds it.
 
-![The five ready-made widgets](images/widgets.jpg)
+![The six ready-made widgets](images/widgets.jpg)
 
 ## Where it fits
 
@@ -87,7 +97,7 @@ and a comment box. Need something else, like a free gift bar? Ask, and Claude ad
 | 2. Which lines get a graphic, and a rough video | `upnova-ad-graphics` (this one) |
 | 3. Real footage, captions and the final edit | `upnova-reels-video` |
 
-The grey block figure in the rough video only holds the presenter's place. The captions are rough too.
+The grey block figure in the rough video only holds the presenter's place. Windows style can use your filmed clip instead. The captions are rough too.
 
 The reels skill was built from other videos, so a few of its habits differ (it fills quiet parts with footage, for example).
 [This list](references/reels-video-differences.md) shows where.

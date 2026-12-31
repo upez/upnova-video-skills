@@ -1,21 +1,25 @@
 // Draws one frame of a talking-head draft: stand-in presenter, widgets, circle, caption, banner.
-// Two styles: "card" (one widget at a time, here) and "canvas" (one sheet and a moving camera, canvas.js).
+// Three styles: "card" (one widget at a time, here), "canvas" (one sheet and a moving camera, canvas.js) and
+// "windows" (store windows in front of and behind the presenter, windows.js).
 // Widgets are live HTML built from data, so circles and zooms follow a named part wherever it lands.
 import { renderScene } from "/figure/scene.js";
 import { ellipse as loop, ink } from "./pen.js";
 import { makeCanvas, VIEW } from "./canvas.js";
+import { makeWindows } from "./windows.js";
 import { SHOP } from "./widgets/common.js";
 import * as bundleBuilder from "./widgets/bundle-builder.js";
 import * as cart from "./widgets/cart.js";
 import * as crossSell from "./widgets/cross-sell.js";
 import * as shopPage from "./widgets/shop-page.js";
 import * as commentBox from "./widgets/comment-box.js";
+import * as report from "./widgets/report.js";
+import * as picture from "./widgets/picture.js";
 
-const WIDGETS = { "bundle-builder": bundleBuilder, cart, "cross-sell": crossSell, "shop-page": shopPage, "comment-box": commentBox };
+const WIDGETS = { "bundle-builder": bundleBuilder, cart, "cross-sell": crossSell, "shop-page": shopPage, "comment-box": commentBox, report, picture };
 const PAGE = 430;                                             // widgets are 430 pixels wide
 const WIN = { x: 35, y: 150, w: 1010, h: 690 };               // the graphic's area, above the presenter
 const CHEST = { x: 120, y: 1335, w: 840, h: 137 };            // where an overlay widget sits on the presenter
-const RED = "#F0352B", BIG = { head: { x: 540, y: 515, h: 470 } }, SMALL = { head: { x: 540, y: 1035, h: 300 } }, LOW = { head: { x: 540, y: 1146, h: 262 } };
+const RED = "#F0352B", BIG = { head: { x: 540, y: 515, h: 470 } }, SMALL = { head: { x: 540, y: 1035, h: 300 } }, LOW = { head: { x: 540, y: 1146, h: 262 } }, WALL = { head: { x: 540, y: 790, h: 380 } };
 
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, k) => a + (b - a) * k;
 const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -23,13 +27,15 @@ const inOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x +
 const during = (t, a, b) => t >= a - 1e-6 && t < b - 1e-6;
 const $ = (id) => document.getElementById(id), show = (el, on) => { el.style.display = on ? "" : "none"; };
 
-const film = await (await fetch("/film.json")).json();
+const film = await (await fetch("/film.json")).json(), fps = film.fps || 30;
 await Promise.all([400, 600, 700].map((w) => document.fonts.load(`${w} 40px Inter`)));
 const dataOf = (s) => ({ ...SHOP, ...WIDGETS[s.widget].defaults, ...film.shop, ...s.data });
-const uses = [...film.shots, ...(film.canvas?.widgets || [])];
+const uses = [...film.shots, ...(film.canvas?.widgets || []), ...(film.windows || [])];
 for (const s of uses) if (!WIDGETS[s.widget]) throw new Error(`Unknown widget "${s.widget}". Use one of: ${Object.keys(WIDGETS).join(", ")}`);
 if (film.canvas) for (const s of film.shots) if (!WIDGETS[s.widget].overlay) throw new Error(`"${s.widget}" is in shots, but this film is in canvas style. Put it on the canvas. Only the comment box can be a shot.`);
 await Promise.all(uses.flatMap((s) => dataOf(s).products).filter((p) => p.image).map((p) => { const i = new Image(); i.src = p.image; return i.decode(); }));
+
+for (const s of uses) if (WIDGETS[s.widget].needsImage) { if (!s.data?.image) throw new Error(`"${s.widget}" needs data.image.`); const i = new Image(); i.src = s.data.image; await i.decode(); s.data.size = [i.naturalWidth, i.naturalHeight]; }
 
 // ---- stand-in presenter: hands [left, right] in metres, always above the table
 const POSES = {
@@ -63,7 +69,7 @@ const last = new Map();
 function build(w, shot, t) {
   const html = WIDGETS[shot.widget].render(dataOf(shot), stateAt(shot, t));
   if (html !== last.get(w)) { w.innerHTML = html; last.set(w, html); }
-  for (const h of shot.hide || []) for (const n of h.parts) find(w, n).style.visibility = t >= (h.from ?? 0) - 1e-6 ? "hidden" : "";
+  for (const h of shot.hide || []) for (const n of h.parts) find(w, n).style.visibility = shot.hide.some((q) => q.parts.includes(n) && during(t, q.from ?? 0, q.to ?? Infinity)) ? "hidden" : "";
 }
 function find(w, name) {
   const el = w.querySelector(`[data-part="${name}"]`);
@@ -106,13 +112,33 @@ function drawShot(shot, t) {
 function fit(el, px, max) { el.style.fontSize = px + "px"; const w = el.offsetWidth; if (w > max) el.style.fontSize = (px * max) / w + "px"; el.style.left = (1080 - el.offsetWidth) / 2 + "px"; }
 function drawWords(t, small) {
   const c = film.captions.find((c) => during(t, c[0], c[1])), el = $("caption"), b = $("banner"), up = film.banner && t < film.banner.until - 1e-6; show(el, c); show(b, up);
+  if (windows) {   // a small white pill on the chest, and the banner as frosted glass tucked behind the head
+    if (c) { el.textContent = c[2].replace("|", " "); fit(el, 50, 900); el.style.top = 1296 + "px"; }
+    if (up) { b.textContent = film.banner.rows.join(" "); fit(b, 55, 1010); b.style.top = (film.banner.y ?? 500) - 760 * Math.max(0, 2 ** (10 * ((t - film.banner.until) / 0.3))) + "px"; }
+    return;
+  }
   if (c) { const [a, rest] = c[2].split("|"); el.textContent = ""; if (rest === undefined) el.textContent = a; else { const p = document.createElement("span"); p.className = "pill"; p.textContent = a; el.append(p, rest); } fit(el, rest === undefined ? 94 : 88, 960); el.style.top = ({ card: 1438, canvas: 1486 }[small] || 1213) - el.offsetHeight / 2 + "px"; }
   if (up) { b.textContent = ""; for (const r of film.banner.rows) { const d = document.createElement("div"); d.textContent = r; b.append(d); } fit(b, 68, 980); b.style.top = 1320 - b.offsetHeight / 2 + "px"; }
 }
 
 const canvas = film.canvas && makeCanvas(film.canvas, { page: PAGE, build, rect, ellipseFor: ellipse, factsOf: (w, t) => WIDGETS[w.widget].facts?.(dataOf(w), stateAt(w, t)) || {} });
+const windows = film.windows && makeWindows(film.windows, { page: PAGE, build, rect, fps, factsOf: (o, t) => WIDGETS[o.widget].facts?.(dataOf(o), stateAt(o, t)) || {} });
+if (windows) $("stage").classList.add("windows");
 const pen = $("figure").getContext("2d");
-window.frame = (t) => {
+// filmed presenter: the clip behind the windows, and the presenter cut out of it on top (scripts/cutout.py)
+const load = async (src) => { const i = new Image(); i.src = src; await i.decode(); return i; };
+async function footage(t) {
+  const f = film.footage, n = String(Math.min(f.frames, Math.round(t * f.fps) + 1)).padStart(5, "0"), [bg, fg] = await Promise.all([load(`/footage/bg/${n}.jpg`), load(`/footage/fg/${n}.webp`)]);
+  const g = $("clip").getContext("2d"), w = f.crop?.w || f.width, box = [f.crop?.x ?? (f.width - w) / 2, f.crop?.y ?? 0, w, (w * 1920) / 1080];
+  g.drawImage(bg, ...box, 0, 0, 1080, 1920); pen.clearRect(0, 0, 1080, 1920); pen.drawImage(fg, ...box, 0, 0, 1080, 1920);
+}
+window.frame = async (t) => {
+  if (windows) {
+    if (film.footage) await footage(t); else { pen.clearRect(0, 0, 1080, 1920); pen.drawImage(renderScene({ presenter: presenter(t), props: [{ type: "desk" }], camera: WALL }).cutout, 0, 0); }
+    show($("clip"), film.footage); for (const id of ["grid", "sheet", "panel", "shadow", "ink"]) show($(id), false);
+    windows.draw(t); drawWords(t); return;
+  }
+  show($("clip"), false);
   const shot = film.shots.find((s) => during(t, s.from, s.to)), small = canvas?.on(t) ? "canvas" : shot && !WIDGETS[shot.widget].overlay ? "card" : "";
   pen.clearRect(0, 0, 1080, 1920); pen.drawImage(renderScene({ presenter: presenter(t), props: [{ type: "desk" }], camera: { card: SMALL, canvas: LOW }[small] || BIG }).cutout, 0, 0);
   show($("grid"), small === "card"); show($("sheet"), small === "canvas"); for (const id of ["panel", "shadow", "ink"]) show($(id), shot);
@@ -122,7 +148,7 @@ window.frame = (t) => {
 };
 // Things the eye would catch, checked before rendering.
 window.warnings = () => {
-  const out = canvas ? canvas.warnings() : [], all = [];
+  const out = canvas ? canvas.warnings() : windows ? windows.warnings() : [], all = [];
   for (const s of film.shots) for (const c of s.circles || []) {
     all.push(c); const id = `circle on "${c.part}" at ${c.from}s`, over = WIDGETS[s.widget].overlay;
     if (c.from < s.from || c.to > s.to) out.push(`${id}: runs outside its shot (${s.from} to ${s.to}s)`);
@@ -138,7 +164,7 @@ window.warnings = () => {
 // every widget whole, with this film's shop data
 window.preview = (name) => {
   for (const el of $("stage").children) show(el, el.id === "panel"); const w = $("widget"), p = $("panel");
-  if (name === undefined) return Object.keys(WIDGETS);
+  if (name === undefined) return Object.keys(WIDGETS).filter((n) => !WIDGETS[n].needsImage);
   build(w, { widget: name, state: WIDGETS[name].overlay ? { typed: 1 } : { items: 2 } }, 0); w.style.zoom = 1.5;
   Object.assign(p.style, { left: 0, top: 0, width: "645px", height: w.offsetHeight * 1.5 + "px", borderRadius: 0 }); $("stage").style.height = document.body.style.height = "auto"; $("stage").style.minHeight = "3000px";
   return Math.ceil(w.offsetHeight * 1.5);
